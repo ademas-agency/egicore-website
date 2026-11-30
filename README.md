@@ -100,9 +100,10 @@ avec `href="ma-page"`.
 
 ## Ce qui reste à faire
 
-- **Pages légales** : CGU et CGV en ligne (`/cgu`, `/cgv`, reprises d'egicore.fr,
-  liées dans le pied de page) ; manquent les mentions légales et la politique
-  de confidentialité.
+- **Pages légales** : CGU, CGV, mentions légales et politique de confidentialité
+  en ligne (`/cgu`, `/cgv`, `/mentions-legales`, `/confidentialite`, liées dans le
+  pied de page). Les deux dernières sont PROVISOIRES (30/11/2026) : médiateur de
+  la consommation à désigner, textes à faire relire.
 - **Liens vers l'application** : « Se connecter » mène à `https://app.egicore.fr`
   (en-tête et menu mobile) ; « Ouvrir un compte » mène encore à la liste d'attente.
 - **En-têtes et pieds de page** : ils sont recopiés dans chaque page. Les

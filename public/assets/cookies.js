@@ -72,7 +72,7 @@
     var d = document.createElement('div');
     d.id = 'egi-ck'; d.setAttribute('role', 'dialog'); d.setAttribute('aria-label', 'Cookies');
     d.innerHTML =
-      '<p><strong>Mesure d’audience</strong>Avec votre accord, nous utilisons Google Analytics pour compter les visites et améliorer le site. Vous pouvez changer d’avis à tout moment. <a href="/confidentialite#cookies-et-traceurs">En savoir plus</a></p>' +
+      '<p><strong>Cookies</strong>Nous utilisons des cookies pour améliorer le site. <a href="/confidentialite#cookies-et-traceurs">En savoir plus</a></p>' +
       '<div class="egi-ck-b"><button type="button" class="egi-ck-non">Refuser</button><button type="button" class="egi-ck-oui">Accepter</button></div>';
     document.body.appendChild(d);
     d.querySelector('.egi-ck-non').onclick = function () { ecrire('non'); effacerGA(); d.remove(); };

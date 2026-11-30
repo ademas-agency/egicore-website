@@ -37,6 +37,7 @@ modification s'y applique partout :
 | `pages-metier*.css`, `pages-metier.js` | les 70 pages métier |
 | `pages-editoriales.css`, `pages-contenu.css` | pages de contenu |
 | `formulaire.js` | l'envoi des formulaires |
+| `cookies.js` | bandeau cookies + Google Analytics (toutes les pages) |
 
 Le reste du CSS et du JS est propre à chaque page et reste dans la page.
 
@@ -65,6 +66,16 @@ erreur honnête plutôt que de laisser croire à un envoi.
 - Le blocage des adresses IP non autorisées doit être désactivé pour les clés
   API (Sécurité → IPs autorisées) : Vercel appelle Brevo depuis des adresses
   qui changent, et Brevo répondrait 401.
+
+## Cookies et Google Analytics
+
+`public/assets/cookies.js` est chargé par toutes les pages. Tant que `GA_ID`
+vaut `null` en haut du fichier, il ne fait rien. Pour brancher Google Analytics,
+remplacer `null` par l'identifiant de mesure (`'G-XXXXXXXXXX'`) : le bandeau
+apparaît, Google Analytics n'est chargé qu'après « Accepter », le choix est
+gardé 6 mois et un lien « Gérer les cookies » s'ajoute au pied de page. Les
+pages `/confidentialite` et `/mentions-legales` décrivent déjà ce
+fonctionnement.
 
 ## Développer en local
 

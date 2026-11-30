@@ -10,7 +10,7 @@
  * ou tout lien href="#gerer-cookies", ou window.egiCookies.open().
  */
 (function () {
-  var GA_ID = null;
+  var GA_ID = 'G-BWY58MH7FF';
   if (!GA_ID) return;
 
   var KEY = 'egi_consent', SIX_MOIS = 15552000, charge = false;

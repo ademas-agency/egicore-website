@@ -13,9 +13,11 @@ HTML), relancez le script, déployez.
 """
 import html, json, pathlib, re
 
+import os
 RACINE = pathlib.Path(__file__).resolve().parent.parent
-PUB = RACINE / "public"
-ARTICLES = json.loads((RACINE / "contenu/articles.json").read_text(encoding="utf-8"))
+# EGICORE_PUBLIC / EGICORE_ARTICLES : générer un aperçu hors du dépôt (copie de public/, fichier d'essai).
+PUB = pathlib.Path(os.environ.get("EGICORE_PUBLIC") or RACINE / "public")
+ARTICLES = json.loads(pathlib.Path(os.environ.get("EGICORE_ARTICLES") or RACINE / "contenu/articles.json").read_text(encoding="utf-8"))
 
 # Un objet du site par catégorie, pour les cartes.
 OBJETS = {"Guide": "bouclier", "Produit": "coffre", "Actualité": "tampon",
@@ -106,6 +108,76 @@ else:
     blog = re.sub(r"<!--blog--><style>.*?</style><!--/blog-->", lambda m: CSS, blog, count=1, flags=re.S)
 (PUB / "blog.html").write_text(blog, encoding="utf-8")
 
+
+# ---------- articles « en chapitres », au style des pages partenaires ----------
+# Champs facultatifs d'un article : "essentiel" (réponse courte sous le titre),
+# "chapitres" (liste), "faq" (liste de {q, r}), "modifie" (AAAA-MM-JJ), "fin" ({titre, texte, bouton, lien}).
+# Un chapitre : {"titre", "em", "dim", "texte" (HTML), "points" [..], "photo", "cadrage",
+#                "carte": {"entete", "logo", "lignes": [{"b", "small", "em", "fort"}]}}
+COCHE = '<i><svg viewBox="0 0 24 24"><path d="M5 12.5l4.2 4.2L19 7"/></svg></i>'
+CSS_CH = """<!--blog-ch--><style>
+.chtx{margin-top:clamp(14px,2.4vh,22px);font-size:17px;line-height:1.7;color:#cbccc6}
+.lite .chtx{color:#3a3b40}
+.chtx p{margin:0 0 1em}.chtx a{color:inherit;text-decoration:underline;text-underline-offset:3px}
+.chtx strong{color:#f3f3ef}.lite .chtx strong{color:#0b0c0e}
+.po .chtx+.pol{margin-top:8px}
+.aress{max-width:62ch;margin-top:22px;font-size:clamp(17px,1.4vw,20px);line-height:1.6}
+.chsrc{max-width:760px;font-size:14px;line-height:1.6;color:#5f6065}
+.chsrc a{color:inherit}
+</style><!--/blog-ch-->"""
+
+def chapitres(a):
+    n = len(a["chapitres"]); out = []
+    for k, c in enumerate(a["chapitres"]):
+        sombre = k % 2 == 0
+        cls = "sec dark po rev" if sombre else "sec lite po"
+        dots = "".join('<i class="on"></i>' if j == k else "<i></i>" for j in range(n))
+        h2 = e(c["titre"])
+        if c.get("em"):
+            h2 = h2.replace(e(c["em"]), f'<em>{e(c["em"])}</em>', 1)
+        if c.get("dim"):
+            h2 += f' <span class="dim">{e(c["dim"])}</span>'
+        pts = "".join(f"<li>{COCHE}{e(x)}</li>" for x in c.get("points", []))
+        carte = c.get("carte")
+        lignes = ""
+        if carte:
+            for i, l in enumerate(carte["lignes"], 1):
+                hi = " pohi" if l.get("fort") else ""
+                lignes += (f'<div class="por{hi}" style="--k:{i}"><span class="pol2"><b>{e(l["b"])}</b>'
+                           f'<small>{e(l.get("small",""))}</small></span><em>{e(l.get("em",""))}</em></div>')
+            lignes = (f'<div class="popn"><div class="poh"><span>{e(carte.get("entete",""))}</span>'
+                      f'<span class="pologo">{e(carte.get("logo",""))}</span></div>{lignes}</div>')
+        photo = c.get("photo", "")
+        img = (f'<img class="poph" src="obj/{photo}" alt="" loading="lazy" style="object-position:{c.get("cadrage","50% 50%")}">'
+               if photo else "")
+        out.append(f'''
+<section class="{cls}" id="ch{k+1}">
+  <div class="wrap pog">
+    <div class="pot">
+      <div class="pon rv" aria-hidden="true"><b>{e(a.get("fil", a["category"]))}</b>{dots}<span>{k+1} / {n}</span></div>
+      <h2 class="h2 rv">{h2}</h2>
+      <div class="chtx rv">{c.get("texte","")}</div>
+      {f'<ul class="pol rv">{pts}</ul>' if pts else ""}
+    </div>
+    <div class="pov rv" aria-hidden="true">{img}{lignes}</div>
+  </div>
+</section>''')
+    return "".join(out)
+
+def faq(a):
+    if not a.get("faq"):
+        return ""
+    det = "".join(f'<details{" open" if i == 0 else ""}><summary>{e(x["q"])}</summary><p>{x["r"]}</p></details>'
+                  for i, x in enumerate(a["faq"]))
+    return f'''
+<section class="sec lite alt">
+  <div class="wrap">
+    <h2 class="h2 rv">Vos questions.</h2>
+    <div class="pfaq">{det}</div>
+    {f'<p class="chsrc">{a["sources"]}</p>' if a.get("sources") else ""}
+  </div>
+</section>'''
+
 # ---------- une page par article ----------
 tete, reste = blog.split('<main id="contenu">', 1)
 pied = reste.split("</main>", 1)[1]
@@ -126,7 +198,16 @@ for a in ARTICLES:
           "datePublished": iso(a), "author": {"@type": "Organization", "name": "Egicore"},
           "publisher": {"@type": "Organization", "name": "Egicore"}, "articleSection": a["category"],
           "mainEntityOfPage": f"https://egicore.fr/{url}"}
+    if a.get("modifie"):
+        ld["dateModified"] = a["modifie"]
     t = t.replace("</head>", '<script type="application/ld+json">' + json.dumps(ld, ensure_ascii=False) + "</script></head>", 1)
+    if a.get("faq"):
+        fq = {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
+            {"@type": "Question", "name": x["q"], "acceptedAnswer": {"@type": "Answer", "text": re.sub(r"<[^>]+>", "", x["r"])}}
+            for x in a["faq"]]}
+        t = t.replace("</head>", '<script type="application/ld+json">' + json.dumps(fq, ensure_ascii=False) + "</script></head>", 1)
+    if a.get("chapitres"):
+        t = t.replace("</head>", CSS_CH + "</head>", 1)
     t = t.replace('href="#contenu"', f'href="{url}#contenu"')
     autres = [x for x in ARTICLES if x["slug"] != a["slug"]][:3]
     main = f'''<main id="contenu">
@@ -152,6 +233,26 @@ for a in ARTICLES:
   </div>
 </section>
 
+{fin}
+
+</main>'''
+    if a.get("chapitres"):
+        maj = f' · mis à jour le {e(a["modifie_txt"])}' if a.get("modifie_txt") else ""
+        main = f'''<main id="contenu">
+
+<section class="phead arhd">
+  <div class="wrap pheadin">
+    <div>
+      <a class="arback" href="blog#articles">← Tous les articles</a><br>
+      <span class="bgcat">{e(a["category"])}</span>
+      <h1 class="rv" style="max-width:22ch">{e(a["title"])}</h1>
+      {f'<p class="lead aress rv">{a["essentiel"]}</p>' if a.get("essentiel") else ""}
+      <p class="armeta">{e(a["date"])}{maj} · {a["readTime"]} min de lecture · {e(a["author"])}</p>
+    </div>
+  </div>
+</section>
+{chapitres(a)}
+{faq(a)}
 {fin}
 
 </main>'''

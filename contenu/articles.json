@@ -1,5 +1,180 @@
 [
   {
+    "slug": "compte-sequestre-comment-ca-marche",
+    "title": "Compte séquestre : c'est quoi et comment ça marche ?",
+    "excerpt": "Un compte sur lequel l'argent du client est gardé par un tiers neutre, puis versé au vendeur au moment prévu. Chez le notaire pour l'immobilier.",
+    "category": "Guide",
+    "date": "3 décembre 2026",
+    "isoDate": "2026-12-03",
+    "modifie": "2026-12-03",
+    "readTime": 6,
+    "author": "Egicore",
+    "content": "",
+    "fil": "Séquestre",
+    "essentiel": "<strong>Un compte séquestre, c'est un compte sur lequel l'argent du client est gardé par un tiers neutre, puis versé au vendeur au moment prévu.</strong> Chez le notaire pour l'immobilier ; chez un autre tiers pour les devis, les chantiers et les livraisons.",
+    "chapitres": [
+      {
+        "titre": "Un compte, un tiers, un moment précis.",
+        "em": "un tiers",
+        "dim": "",
+        "texte": "<p>Un compte séquestre est un compte sur lequel une somme d'argent est gardée par un tiers neutre, en attendant qu'une condition soit remplie (une livraison, une signature, la fin d'un chantier). L'argent n'appartient plus au client et pas encore au vendeur. Le tiers le rendra à celui à qui il revient, au moment prévu.</p><p>C'est ce qu'on appelle le séquestre conventionnel : un dépôt fait par deux personnes entre les mains d'un tiers, qui s'engage à remettre la somme à celle qui sera désignée. La pratique est ancienne : d'abord utilisée dans les ventes immobilières, elle s'est étendue depuis à d'autres paiements.</p>",
+        "points": [
+          "Un tiers neutre tient l'argent",
+          "L'argent attend un moment précis",
+          "C'est le séquestre conventionnel"
+        ],
+        "carte": {
+          "entete": "Le compte séquestre",
+          "logo": "Trois acteurs",
+          "lignes": [
+            {
+              "b": "Le client",
+              "small": "Celui qui paie",
+              "em": "Dépose"
+            },
+            {
+              "b": "Le tiers neutre",
+              "small": "Ni le client, ni le vendeur",
+              "em": "Garde"
+            },
+            {
+              "b": "Le vendeur",
+              "small": "Au moment prévu",
+              "em": "Reçoit",
+              "fort": true
+            }
+          ]
+        },
+        "photo": "ph-b-compte-sequestre-comment-ca-marche-1.webp",
+        "cadrage": "50% 50%"
+      },
+      {
+        "titre": "Chez le notaire, pour l'immobilier.",
+        "em": "le notaire",
+        "dim": "",
+        "texte": "<p>Dans une vente immobilière, le séquestre est tenu par le notaire. L'acheteur verse une somme à la signature du compromis ou de la promesse de vente ; elle est bloquée sur le compte séquestre du notaire jusqu'à la conclusion du contrat de vente. <a href=\"https://www.service-public.gouv.fr/particuliers/vosdroits/F2965\">Service-Public</a> indique qu'en pratique, l'indemnité d'immobilisation est comprise entre <strong>5 % et 10 %</strong> du prix de vente.</p><p>Si la vente se fait, la somme est imputée sur le prix le jour de la signature. Si une condition suspensive n'est pas levée (refus de prêt, par exemple), elle est rendue à l'acheteur. Le notaire est séquestre d'usage : il ne possède pas l'argent, il le garde.</p>",
+        "points": [
+          "Chez le notaire, c'est l'usage",
+          "Entre 5 % et 10 % du prix",
+          "Rendu si une condition n'est pas levée"
+        ],
+        "carte": {
+          "entete": "Vente immobilière",
+          "logo": "Notaire",
+          "lignes": [
+            {
+              "b": "Qui tient l'argent",
+              "small": "Séquestre d'usage",
+              "em": "Le notaire"
+            },
+            {
+              "b": "Combien",
+              "small": "Du prix de vente",
+              "em": "5 à 10 %",
+              "fort": true
+            },
+            {
+              "b": "Jusqu'à quand",
+              "small": "Acte authentique",
+              "em": "Signature"
+            }
+          ]
+        },
+        "photo": "ph-b-compte-sequestre-comment-ca-marche-2.webp",
+        "cadrage": "50% 50%"
+      },
+      {
+        "titre": "Et pour un chantier ? Pour une livraison ?",
+        "em": "un chantier",
+        "dim": "",
+        "texte": "<p>Hors immobilier, le besoin est le même. Un chantier à démarrer, une machine fabriquée sur mesure, un meuble à livrer dans six semaines : le vendeur engage des frais pour commander et préparer, et l'acheteur ne connaît pas toujours l'entreprise. Un compte séquestre tenu par un tiers neutre règle les deux côtés : l'argent est là, et il attend le moment convenu.</p><p>Egicore est un <a href=\"achat-tiers-de-confiance\">compte séquestre</a> pour ces paiements, hors immobilier. Le vendeur est toujours une entreprise vérifiée ; l'acheteur peut être une entreprise ou un particulier. Le lien de paiement commence par egicore.fr et l'argent est gardé chez un établissement de paiement jusqu'au moment inscrit sur le devis.</p>",
+        "points": [
+          "Un chantier, une machine, une livraison à distance",
+          "L'argent est là, il attend le devis",
+          "Jamais entre particuliers"
+        ],
+        "carte": {
+          "entete": "Devis D-2048 · 18 400 €",
+          "logo": "SCI Les Tilleuls",
+          "lignes": [
+            {
+              "b": "Acompte",
+              "small": "Au démarrage",
+              "em": "5 520 €"
+            },
+            {
+              "b": "Gardé en sécurité",
+              "small": "Chez un tiers",
+              "em": "egicore.fr/p/…",
+              "fort": true
+            },
+            {
+              "b": "Solde",
+              "small": "À la fin",
+              "em": "12 880 €"
+            }
+          ]
+        },
+        "photo": "ph-b-compte-sequestre-comment-ca-marche-3.webp",
+        "cadrage": "50% 50%"
+      },
+      {
+        "titre": "Les étapes : dépôt, livraison, versement.",
+        "em": "étapes",
+        "dim": "",
+        "texte": "<p>Le principe est le même à chaque fois. D'abord, le vendeur établit un devis signé qui indique le montant, les dates et ce que le paiement couvre. Ensuite, le client dépose la somme sur le compte séquestre, depuis sa banque (virement, Pay by Bank, prélèvement). Enfin, le vendeur livre ou termine son chantier ; après la validation ou le délai prévu, l'argent est versé.</p><p>Avec <a href=\"comment-ca-marche\">Egicore</a>, l'acheteur a sept jours après la livraison pour valider. Sans réponse, le solde est versé au vendeur. En cas de désaccord, l'argent reste où il est et un médiateur tranche, sans frais. Si vous êtes acheteur, vous pouvez <a href=\"achat-recommander\">proposer ce fonctionnement</a> à votre artisan ou à votre vendeur.</p>",
+        "points": [
+          "Un devis signé, un dépôt, une livraison",
+          "Sept jours pour valider après la livraison",
+          "Désaccord : médiation, sans frais"
+        ],
+        "carte": {
+          "entete": "Les étapes",
+          "logo": "Compte séquestre",
+          "lignes": [
+            {
+              "b": "Le client dépose",
+              "small": "Depuis sa banque",
+              "em": "Avant le démarrage"
+            },
+            {
+              "b": "La livraison a lieu",
+              "small": "Ou la fin du chantier",
+              "em": "Validation"
+            },
+            {
+              "b": "L'argent est versé",
+              "small": "Au moment prévu",
+              "em": "Au vendeur",
+              "fort": true
+            }
+          ]
+        },
+        "photo": "ph-b-compte-sequestre-comment-ca-marche-4.webp",
+        "cadrage": "50% 50%"
+      }
+    ],
+    "faq": [
+      {
+        "q": "Compte séquestre : c'est quoi et comment ça marche ?",
+        "r": "Un compte séquestre est un compte sur lequel une somme est gardée par un tiers neutre, en attendant qu'une condition soit remplie (une livraison, une signature, la fin d'un chantier). Le tiers remet ensuite l'argent à celui à qui il revient, au moment prévu. On parle alors de séquestre conventionnel."
+      },
+      {
+        "q": "Comment ouvre-t-on un compte séquestre ?",
+        "r": "On ne l'ouvre pas soi-même : c'est le tiers qui le tient. Pour une vente immobilière, c'est en général le notaire. Pour un devis professionnel, c'est un établissement de paiement qui joue ce rôle. Chaque dépôt est rattaché à un devis ou un contrat signé."
+      },
+      {
+        "q": "Peut-on utiliser un compte séquestre pour acheter une voiture ?",
+        "r": "Oui, pour un achat auprès d'une entreprise (concessionnaire, mandataire, importateur). Egicore ne traite pas les ventes entre particuliers ; pour un achat de particulier à particulier, il faut une autre solution."
+      },
+      {
+        "q": "Le notaire est-il le seul tiers possible ?",
+        "r": "Non. Le notaire tient le séquestre pour l'immobilier. Pour les autres paiements, le tiers peut être un établissement de paiement, un avocat ou, dans certains cas, un professionnel du droit désigné. Le principe reste le même : le tiers garde l'argent jusqu'au moment prévu."
+      }
+    ],
+    "sources": "Source : <a href=\"https://www.service-public.gouv.fr/particuliers/vosdroits/F2965\">Service-Public, Promesse de vente d'un logement existant : promesse unilatérale ou compromis, consulté le 3 décembre 2026</a>."
+  },
+  {
     "id": "a1b2c3d4-e5f6-7890-abcd-ef1234567801",
     "slug": "comment-evaluer-solvabilite-partenaire",
     "title": "Comment évaluer la solvabilité d\u2019un partenaire commercial\u00a0?",

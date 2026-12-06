@@ -1,5 +1,219 @@
 [
   {
+    "slug": "sequestre-etape-par-etape",
+    "title": "Le paiement par séquestre, étape par étape",
+    "excerpt": "Devis importé, lien envoyé à celui qui paie, dépôt depuis sa banque, prestation, sept jours pour vérifier, puis versement. Côté pro et côté client.",
+    "category": "Produit",
+    "date": "6 décembre 2026",
+    "isoDate": "2026-12-06",
+    "modifie": "2026-12-06",
+    "readTime": 6,
+    "author": "Egicore",
+    "content": "",
+    "fil": "Séquestre",
+    "essentiel": "<strong>Le client dépose le montant du devis avant le démarrage.</strong> L'argent est gardé en sécurité par un établissement de paiement, puis versé à l'entreprise au moment prévu : l'acompte au démarrage, le solde à la fin, après sept jours pour vérifier.",
+    "chapitres": [
+      {
+        "titre": "Le devis. Importé en un clic.",
+        "em": "Importé",
+        "dim": "",
+        "texte": "<p>Avec le paiement par séquestre, tout part du devis. Il est importé depuis une boîte mail, un logiciel de facturation ou déposé en ligne. En quelques secondes, le devis est reconnu : montant total, acompte prévu au démarrage, date de la prestation ou de la livraison, coordonnées du client.</p><p>À partir de ce devis, un lien de paiement unique est créé. C'est ce lien que l'entreprise va envoyer à son client pour qu'il dépose le montant. Avant le démarrage, pas après.</p><p>Côté pro, le devis reste visible dans un espace, à côté des autres. Côté client, il n'a rien à préparer pour l'instant : il attend de recevoir le lien.</p>",
+        "points": [
+          "Devis importé depuis mail ou logiciel",
+          "Montant, acompte, date reconnus",
+          "Un lien de paiement unique créé"
+        ],
+        "carte": {
+          "entete": "Devis importé",
+          "logo": "D-2048",
+          "lignes": [
+            {
+              "b": "Montant du devis",
+              "small": "Prestation complète",
+              "em": "24 600 €"
+            },
+            {
+              "b": "Acompte prévu",
+              "small": "Au démarrage",
+              "em": "7 380 €"
+            },
+            {
+              "b": "Lien de paiement",
+              "small": "À envoyer au client",
+              "em": "Prêt",
+              "fort": true
+            }
+          ]
+        },
+        "photo": "ph-b-sequestre-etape-par-etape-1.webp",
+        "cadrage": "50% 50%"
+      },
+      {
+        "titre": "Le lien envoyé. Le client dépose.",
+        "em": "envoyé",
+        "dim": "",
+        "texte": "<p>Le lien part au client par e-mail ou SMS. Il clique, retrouve son devis à l'écran : montant, prestation, dates. Il reconnaît ce qu'il va payer avant de bouger son argent. Le même écran accueille un particulier et une entreprise.</p><p>Le dépôt se fait depuis la banque du client, en virement classique, en Pay by Bank ou par prélèvement pour les entreprises. Pas de carte, donc pas de plafond de carte. Un virement SEPA classique est réalisé entre 24 et 48 heures après son enregistrement par la banque. Avec le virement SEPA instantané, les fonds sont mis à disposition en moins de 10 secondes, 24 heures sur 24 et 7 jours sur 7.</p><p>Le client reçoit un message dès que son dépôt est bien arrivé. L'entreprise aussi. Chacun suit la même étape, en même temps.</p>",
+        "points": [
+          "Lien reçu par mail ou SMS",
+          "Virement, Pay by Bank ou prélèvement",
+          "Instantané : moins de 10 secondes"
+        ],
+        "carte": {
+          "entete": "Dépôt du client",
+          "logo": "Depuis sa banque",
+          "lignes": [
+            {
+              "b": "SEPA classique",
+              "small": "Après enregistrement",
+              "em": "24 à 48 h"
+            },
+            {
+              "b": "SEPA instantané",
+              "small": "Disponible en continu",
+              "em": "10 secondes"
+            },
+            {
+              "b": "Lien unique",
+              "small": "À la couleur du pro",
+              "em": "egicore.fr/p/…",
+              "fort": true
+            }
+          ]
+        },
+        "photo": "ph-b-sequestre-etape-par-etape-2.webp",
+        "cadrage": "50% 50%"
+      },
+      {
+        "titre": "L'argent gardé. Pendant la prestation.",
+        "em": "gardé",
+        "dim": "",
+        "texte": "<p>Une fois le dépôt fait, l'argent n'est pas sur le compte de l'entreprise. Il est gardé en sécurité par un établissement de paiement, le temps de la prestation : travaux, fabrication, livraison ou service. Le client voit quand son dépôt a été reçu, et à quel moment il sera versé. L'entreprise, elle, voit que l'argent est bien là avant de se lancer.</p><p>Si le devis prévoit un acompte au démarrage, cet acompte est versé au pro le jour prévu. Le solde reste gardé jusqu'à la fin, sur le même lien. Rien n'est débloqué en dehors de ce qui est écrit sur le devis signé.</p>",
+        "points": [
+          "Argent gardé, pas sur le compte du pro",
+          "Acompte versé le jour prévu au devis",
+          "Solde gardé jusqu'à la fin"
+        ],
+        "carte": {
+          "entete": "Pendant la prestation",
+          "logo": "Devis D-2048",
+          "lignes": [
+            {
+              "b": "Acompte au démarrage",
+              "small": "Versé au pro le jour J",
+              "em": "7 380 €"
+            },
+            {
+              "b": "Solde gardé",
+              "small": "En sécurité",
+              "em": "17 220 €"
+            },
+            {
+              "b": "Suivi",
+              "small": "Côté client et côté pro",
+              "em": "En direct",
+              "fort": true
+            }
+          ]
+        },
+        "photo": "ph-b-sequestre-etape-par-etape-3.webp",
+        "cadrage": "50% 50%"
+      },
+      {
+        "titre": "Sept jours pour vérifier.",
+        "em": "Sept jours",
+        "dim": "",
+        "texte": "<p>À la fin de la prestation ou à la livraison, le client reçoit un message : « est-ce que tout est conforme ? ». Il a sept jours pour répondre. S'il valide, l'argent est versé. S'il ne dit rien, le versement part à l'issue de ces sept jours. S'il signale un problème, l'argent ne bouge pas.</p><p>Un rappel est envoyé avant le versement automatique, pour qu'aucun paiement ne parte à son insu. S'il préfère valider plus tôt, il peut le faire dès la fin de la prestation.</p><p>En cas de désaccord, personne ne touche à l'argent. Un médiateur neutre regarde le dossier, sans frais, et une solution est proposée aux deux parties.</p>",
+        "points": [
+          "Message envoyé à la fin ou à la livraison",
+          "Sans réponse : versement à l'issue des sept jours",
+          "Désaccord : médiation à 0 €"
+        ],
+        "carte": {
+          "entete": "À la fin",
+          "logo": "Sept jours",
+          "lignes": [
+            {
+              "b": "Le client valide",
+              "small": "Dans son espace",
+              "em": "Versé"
+            },
+            {
+              "b": "Pas de réponse",
+              "small": "À l'issue des sept jours",
+              "em": "Versé"
+            },
+            {
+              "b": "Désaccord",
+              "small": "Médiation neutre",
+              "em": "0 €",
+              "fort": true
+            }
+          ]
+        },
+        "photo": "ph-b-sequestre-etape-par-etape-4.webp",
+        "cadrage": "50% 50%"
+      },
+      {
+        "titre": "Le versement. Au moment prévu.",
+        "em": "versement",
+        "dim": "",
+        "texte": "<p>Le versement arrive sur le compte de l'entreprise par virement. Trois étapes au total : le devis importé qui crée le lien de paiement, le dépôt fait par le client depuis sa banque, le versement au moment prévu sur le devis signé.</p><p>Avec Egicore, chaque étape se suit depuis un espace unique, à côté des devis. Un score de solvabilité du client s'affiche à chaque import, avec un niveau de risque et un acompte conseillé. <strong>Egicore n'est pas une société de notation : le score est un repère pour choisir le montant à faire déposer, pas une garantie. C'est vous qui décidez.</strong></p><p>Pour aller plus loin : <a href=\"comment-ca-marche\">côté pro</a>, <a href=\"achat-comment-ca-marche\">côté client</a>, et le <a href=\"achat-trajet-argent\">trajet de l'argent</a>. Vous êtes acheteur et votre vendeur ne connaît pas encore cette façon de payer ? Vous pouvez <a href=\"achat-recommander\">la lui proposer</a>.</p>",
+        "points": [
+          "Trois étapes : devis, dépôt, versement",
+          "Un score, un repère, pas une garantie",
+          "Côté client : proposez-le à votre vendeur"
+        ],
+        "carte": {
+          "entete": "Les trois étapes",
+          "logo": "Devis · Dépôt · Versement",
+          "lignes": [
+            {
+              "b": "1. Le devis",
+              "small": "Importé par le pro",
+              "em": "Lien créé"
+            },
+            {
+              "b": "2. Le dépôt",
+              "small": "Par le client",
+              "em": "Depuis sa banque"
+            },
+            {
+              "b": "3. Le versement",
+              "small": "Au moment prévu",
+              "em": "Au pro",
+              "fort": true
+            }
+          ]
+        },
+        "photo": "ph-b-sequestre-etape-par-etape-5.webp",
+        "cadrage": "50% 50%"
+      }
+    ],
+    "faq": [
+      {
+        "q": "Comment fonctionne le paiement par séquestre ?",
+        "r": "Le client dépose le montant du devis sur un lien de paiement avant le démarrage. L'argent est gardé en sécurité par un établissement de paiement. Il est versé à l'entreprise au moment prévu sur le devis : l'acompte au démarrage, le solde à la fin, après sept jours pour vérifier."
+      },
+      {
+        "q": "Qui garde l'argent pendant la prestation ?",
+        "r": "L'argent n'est ni sur le compte du pro ni sur celui du client. Il est gardé en sécurité par un établissement de paiement, jusqu'au moment prévu sur le devis signé."
+      },
+      {
+        "q": "Combien de temps le client a-t-il pour vérifier à la fin ?",
+        "r": "Sept jours à compter de la fin de la prestation ou de la livraison. S'il valide, l'argent est versé. S'il ne dit rien, le versement part à l'issue des sept jours. S'il signale un problème, l'argent ne bouge pas."
+      },
+      {
+        "q": "Que se passe-t-il en cas de désaccord ?",
+        "r": "L'argent reste où il est, ni versé au pro ni rendu au client. Un médiateur neutre regarde le dossier, sans frais, et une solution est proposée aux deux parties."
+      },
+      {
+        "q": "Qui peut utiliser le paiement par séquestre ?",
+        "r": "Le vendeur est toujours une entreprise vérifiée (immatriculation, activité, dirigeants). L'acheteur peut être une entreprise ou un particulier. Ce n'est pas adapté à la vente entre particuliers ni à l'achat immobilier, qui passe par un notaire."
+      }
+    ],
+    "sources": "Sources : <a href=\"https://www.service-public.gouv.fr/particuliers/vosdroits/F2384\">Service-public.gouv.fr, le virement bancaire</a> ; <a href=\"https://presse.economie.gouv.fr/le-comite-national-des-moyens-de-paiement-se-felicite-de-la-publication-du-reglement-virement-instantane-au-journal-officiel-de-lunion-europeenne/\">Comité national des moyens de paiement, communiqué sur le virement instantané</a>."
+  },
+  {
     "slug": "compte-sequestre-comment-ca-marche",
     "title": "Compte séquestre : c'est quoi et comment ça marche ?",
     "excerpt": "Un compte sur lequel l'argent du client est gardé par un tiers neutre, puis versé au vendeur au moment prévu. Chez le notaire pour l'immobilier.",

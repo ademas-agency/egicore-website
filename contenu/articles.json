@@ -1,5 +1,182 @@
 [
   {
+    "slug": "virement-instantane-annuler",
+    "title": "Virement instantané : peut-on l'annuler ?",
+    "excerpt": "Non. Dès que votre banque reçoit l'ordre, le virement instantané est irrévocable. Aucun rappel possible : l'argent part en quelques secondes.",
+    "category": "Guide",
+    "date": "8 décembre 2026",
+    "isoDate": "2026-12-08",
+    "modifie": "2026-12-08",
+    "readTime": 5,
+    "author": "Egicore",
+    "content": "",
+    "fil": "Paiement",
+    "essentiel": "<strong>Non, un virement instantané ne s'annule pas.</strong> Dès que votre banque reçoit l'ordre, il est irrévocable : l'argent est crédité en quelques secondes et aucun rappel automatique n'est possible.",
+    "chapitres": [
+      {
+        "titre": "Un virement qui part en 10 secondes.",
+        "em": "en 10 secondes",
+        "dim": "",
+        "texte": "<p>Le virement instantané permet de transférer des fonds entre deux comptes bancaires de la zone euro en quelques secondes, à toute heure, tous les jours. Service-Public.gouv.fr indique que l'opération « ne prend que 10 secondes pour être exécuté » et qu'elle est « accessible 7 jours sur 7, 24 heures sur 24 ».</p><p>Depuis le 9 janvier 2025, dans toutes les banques françaises, émettre un virement instantané est devenu une opération gratuite, au même tarif qu'un virement classique. C'est désormais un moyen de paiement grand public, y compris le dimanche soir ou pendant les vacances.</p><p>Côté vendeur, le changement est concret : un règlement peut tomber en moins d'une minute, sans attendre l'ouverture de la banque. Et avec la même rapidité, une erreur ou une fraude peut partir sans retour.</p>",
+        "points": [
+          "Entre deux comptes en zone euro",
+          "10 secondes, 7 jours sur 7",
+          "Gratuit depuis le 9 janvier 2025"
+        ],
+        "carte": {
+          "entete": "Virement instantané",
+          "logo": "Zone euro",
+          "lignes": [
+            {
+              "b": "Délai d'exécution",
+              "small": "Maximum",
+              "em": "10 secondes"
+            },
+            {
+              "b": "Disponibilité",
+              "small": "Tous les jours",
+              "em": "24 h / 24"
+            },
+            {
+              "b": "Prix d'un ordre",
+              "small": "Depuis le 9 janvier 2025",
+              "em": "Gratuit",
+              "fort": true
+            }
+          ]
+        },
+        "photo": "ph-b-virement-instantane-annuler-1.webp",
+        "cadrage": "50% 50%"
+      },
+      {
+        "titre": "Parti, il ne s'annule plus.",
+        "em": "ne s'annule plus",
+        "dim": "",
+        "texte": "<p>La réponse à la question est courte : non. Le Centre européen des consommateurs rappelle qu'« une fois le virement parti, il est quasiment impossible de l'annuler. Dès lors que la banque reçoit votre ordre de paiement, il devient irrévocable ».</p><p>Ni le client, ni sa banque ne peuvent rappeler les fonds d'autorité. Si l'IBAN ou le montant est faux, la seule voie reste de contacter le bénéficiaire pour un remboursement amiable. Votre banque peut aussi demander à la banque destinataire un retour de fonds, mais celle-ci n'est pas tenue d'accepter.</p><p>La conclusion est pratique : la prudence se place AVANT de valider, pas après. Vérifiez le montant, l'IBAN et le nom du bénéficiaire tel qu'il s'affiche ; côté <a href=\"securite\">sécurité</a>, c'est le seul moment où vous gardez la main.</p>",
+        "points": [
+          "Irrévocable dès l'envoi",
+          "Aucun rappel automatique",
+          "La prudence se joue avant, pas après"
+        ],
+        "carte": {
+          "entete": "Classique ou instantané ?",
+          "logo": "Deux ordres",
+          "lignes": [
+            {
+              "b": "Virement classique",
+              "small": "Avant exécution",
+              "em": "Annulable"
+            },
+            {
+              "b": "Virement instantané",
+              "small": "Dès l'envoi",
+              "em": "Irrévocable",
+              "fort": true
+            },
+            {
+              "b": "Retour des fonds",
+              "small": "Accord du bénéficiaire",
+              "em": "Non automatique"
+            }
+          ]
+        }
+      },
+      {
+        "titre": "Une capture d'écran ne prouve rien.",
+        "em": "ne prouve rien",
+        "dim": "",
+        "texte": "<p>Côté vendeur, la rapidité du virement instantané ouvre une autre porte : la fausse preuve. Une capture d'écran envoyée par l'acheteur, un SMS « Virement effectué » ou un e-mail qui ressemble à une confirmation bancaire peuvent être fabriqués en quelques minutes. C'est la base des arnaques au paiement dans le <a href=\"metier-commerce\">commerce</a> et sur les sites d'annonces.</p><p>La seule preuve qu'un virement instantané est arrivé, c'est la ligne de crédit visible dans VOTRE application bancaire, à vous. Pas celle de l'acheteur. En cas de doute, ouvrez l'application et actualisez : si l'argent n'est pas là deux minutes après l'envoi annoncé, c'est qu'il n'a pas été envoyé.</p><p>Depuis le 9 octobre 2025, les banques de la zone euro proposent la Vérification du bénéficiaire : la banque de l'émetteur compare le nom saisi et l'IBAN. C'est une aide pour celui qui paie, pas pour celui qui reçoit.</p>",
+        "points": [
+          "Une capture d'écran ne vaut pas preuve",
+          "Seul votre compte, dans votre appli, fait foi",
+          "VoP : aide côté émetteur, pas côté vendeur"
+        ],
+        "carte": {
+          "entete": "Avant de livrer",
+          "logo": "Côté vendeur",
+          "lignes": [
+            {
+              "b": "Capture d'écran acheteur",
+              "small": "Document reçu",
+              "em": "Ne vaut rien"
+            },
+            {
+              "b": "SMS de confirmation",
+              "small": "Peut être falsifié",
+              "em": "À ignorer"
+            },
+            {
+              "b": "Compte crédité",
+              "small": "Dans votre application",
+              "em": "La seule preuve",
+              "fort": true
+            }
+          ]
+        },
+        "photo": "ph-b-virement-instantane-annuler-3.webp",
+        "cadrage": "50% 50%"
+      },
+      {
+        "titre": "Déposé, puis versé.",
+        "em": "Déposé",
+        "dim": "Avant la livraison.",
+        "texte": "<p>Quand un acheteur ne peut pas annuler son virement, c'est rassurant. Quand il peut vous envoyer une fausse confirmation, c'est l'inverse. Entre les deux, il y a une autre voie : faire déposer l'argent AVANT la livraison, sans dépendre de ce que montre son écran.</p><p>Avec Egicore, l'acheteur dépose le montant du devis sur un lien qui commence par egicore.fr. L'argent est gardé en sécurité chez un établissement de paiement, puis versé à l'entreprise au moment prévu : l'acompte au démarrage, le solde une fois la livraison acceptée. Vous voyez, avant d'expédier, que les fonds sont bien là. Jamais de communication d'IBAN par SMS, jamais de capture d'écran à interpréter.</p><p>Un score sur 100 s'affiche sur le devis pour vous aider à fixer le dépôt. <strong>Egicore n'est pas une société de notation : le score est un repère pour choisir le montant à faire déposer, pas une garantie. C'est vous qui décidez.</strong> En cas de désaccord, l'argent ne bouge pas ; un médiateur tranche, sans frais. Voir le <a href=\"achat-trajet-argent\">trajet de l'argent</a>.</p>",
+        "points": [
+          "Déposé avant la livraison",
+          "Visible côté vendeur avant d'expédier",
+          "Un désaccord ? Médiation à 0 €"
+        ],
+        "carte": {
+          "entete": "Avec Egicore",
+          "logo": "Devis D-4871",
+          "lignes": [
+            {
+              "b": "Montant du devis",
+              "small": "Avant livraison",
+              "em": "Déposé",
+              "fort": true
+            },
+            {
+              "b": "Score de solvabilité",
+              "small": "Repère, votre choix",
+              "em": "76 / 100"
+            },
+            {
+              "b": "En cas de litige",
+              "small": "Médiation",
+              "em": "0 €"
+            }
+          ]
+        },
+        "photo": "ph-b-virement-instantane-annuler-4.webp",
+        "cadrage": "50% 50%"
+      }
+    ],
+    "faq": [
+      {
+        "q": "Virement instantané : peut-on l'annuler ?",
+        "r": "Non. Dès que votre banque reçoit l'ordre de paiement, le virement instantané est irrévocable (Centre européen des consommateurs). L'ordre s'exécute en quelques secondes et aucun rappel automatique n'est possible. En cas d'erreur, la seule voie est de demander au bénéficiaire un remboursement amiable."
+      },
+      {
+        "q": "Comment annuler un virement instantané avec ma banque (Crédit Agricole, Boursorama, LCL, Société Générale) ?",
+        "r": "Aucune banque ne peut annuler un virement instantané une fois l'ordre reçu : le délai d'exécution est de 10 secondes (Service-Public.gouv.fr). Votre banque peut demander un retour de fonds à la banque destinataire, qui n'est pas tenue d'accepter. La prudence se joue avant de valider."
+      },
+      {
+        "q": "Un acheteur m'envoie une capture d'écran « virement effectué » : est-ce une preuve ?",
+        "r": "Non. Une capture d'écran, un SMS ou un e-mail peuvent être falsifiés en quelques minutes. Seule la ligne de crédit, affichée dans votre propre application bancaire, prouve que l'argent est bien sur votre compte. Attendez-la avant de livrer."
+      },
+      {
+        "q": "La vérification du bénéficiaire me protège-t-elle en tant que vendeur ?",
+        "r": "Non. Depuis le 9 octobre 2025, la Vérification du bénéficiaire compare le nom saisi par l'émetteur avec le titulaire réel de l'IBAN (Fédération bancaire française). Le signal s'affiche côté émetteur. Côté vendeur, elle ne remplace pas la confirmation de crédit visible sur votre compte."
+      },
+      {
+        "q": "J'ai envoyé un virement instantané au mauvais IBAN, que faire ?",
+        "r": "Prévenez immédiatement votre banque et le bénéficiaire. Votre banque peut demander à la banque destinataire un retour de fonds, sans obligation d'acceptation. Si le bénéficiaire refuse de rendre les sommes reçues à tort, le remboursement amiable reste la seule voie rapide."
+      }
+    ],
+    "sources": "Sources : <a href=\"https://www.service-public.gouv.fr/particuliers/actualites/A17985\">Service-Public.gouv.fr, Virement instantané gratuit à partir du 9 janvier 2025</a> ; <a href=\"https://www.europe-consommateurs.eu/publications/presse/virements-instantanes/\">Centre européen des consommateurs France, Virements instantanés en euros : rapides et gratuits, mais pas sans risques</a> ; <a href=\"https://fbf.fr/fr/la-securite-des-virements-renforcee-a-partir-du-9-octobre-2025-lancement-du-service-de-verification-du-beneficiaire/\">Fédération bancaire française, La sécurité des virements renforcée à partir du 9 octobre 2025</a>."
+  },
+  {
     "slug": "sequestre-etape-par-etape",
     "title": "Le paiement par séquestre, étape par étape",
     "excerpt": "Devis importé, lien envoyé à celui qui paie, dépôt depuis sa banque, prestation, sept jours pour vérifier, puis versement. Côté pro et côté client.",

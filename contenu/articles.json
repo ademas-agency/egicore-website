@@ -1,5 +1,180 @@
 [
   {
+    "slug": "combien-acompte-travaux",
+    "title": "Combien d'acompte pour des travaux ?",
+    "excerpt": "Pas de minimum ni de maximum fixé par la loi. L'usage est de 20 à 30 % du devis, davantage pour le sur-mesure. Le bon montant dépend du client.",
+    "category": "Guide",
+    "date": "9 décembre 2026",
+    "isoDate": "2026-12-09",
+    "modifie": "2026-12-09",
+    "readTime": 5,
+    "author": "Egicore",
+    "content": "",
+    "fil": "Acompte",
+    "essentiel": "<strong>La loi ne fixe ni plancher ni plafond.</strong> L'usage reste 20 à 30 % du devis signé, davantage pour du sur-mesure ; exiger la totalité avant le démarrage est jugé excessif (réponse à la question écrite n° 7506).",
+    "chapitres": [
+      {
+        "titre": "La loi ne fixe aucun montant.",
+        "em": "aucun montant",
+        "dim": "",
+        "texte": "<p>Pour un chantier de travaux, aucun texte n'oblige à demander un acompte précis, et aucun ne l'interdit non plus. Le gouvernement l'a rappelé en répondant à la question écrite n° 7506 au Journal officiel du 9 décembre 2025 : <strong>« Actuellement aucun montant minimum, ni maximum n'est donc défini légalement. »</strong></p><p>La même réponse ajoute que faire payer la totalité avant le démarrage « paraît excessif » et peut entraîner un déséquilibre significatif. Entre ces deux bornes, c'est le devis signé qui tranche : la somme, la date du versement et ce qu'il paie doivent y figurer noir sur blanc.</p>",
+        "points": [
+          "Pas de plancher légal",
+          "Pas de plafond légal",
+          "Le devis signé fixe le montant"
+        ],
+        "carte": {
+          "entete": "Ce que dit la loi",
+          "logo": "QE n° 7506",
+          "lignes": [
+            {
+              "b": "Minimum",
+              "small": "Fixé par la loi",
+              "em": "Aucun"
+            },
+            {
+              "b": "Maximum",
+              "small": "Fixé par la loi",
+              "em": "Aucun"
+            },
+            {
+              "b": "Totalité d'avance",
+              "small": "Réponse du gouvernement",
+              "em": "Excessif",
+              "fort": true
+            }
+          ]
+        },
+        "photo": "ph-b-combien-acompte-travaux-1.webp",
+        "cadrage": "50% 50%"
+      },
+      {
+        "titre": "20 à 30 %, plus pour le sur-mesure.",
+        "em": "20 à 30 %",
+        "dim": "L'usage.",
+        "texte": "<p>La même réponse officielle donne un repère clair : <strong>« En pratique, il est d'usage de demander un acompte entre 20 et 30 % du total. »</strong> C'est la fourchette qu'on retrouve sur la plupart des devis signés pour une rénovation ou une pose classique.</p><p>Elle monte quand le chantier coûte avant de démarrer : menuiseries sur mesure, pergolas, vérandas, cuisines fabriquées en atelier, matériaux spécifiques. L'acompte couvre alors au moins ce que vous commandez chez votre fournisseur avant de poser. La raison tient en une ligne sur le devis, pas en un pourcentage rond pour la forme.</p>",
+        "points": [
+          "Usage courant : 20 à 30 %",
+          "Davantage pour le sur-mesure",
+          "La raison figure sur le devis"
+        ],
+        "carte": {
+          "entete": "Repère d'usage",
+          "logo": "Acompte au devis",
+          "lignes": [
+            {
+              "b": "Rénovation, pose",
+              "small": "Chantier classique",
+              "em": "20 à 30 %"
+            },
+            {
+              "b": "Sur-mesure, ateliers",
+              "small": "Fabrication avant pose",
+              "em": "Plus élevé"
+            },
+            {
+              "b": "Totalité d'avance",
+              "small": "Avant démarrage",
+              "em": "Excessif",
+              "fort": true
+            }
+          ]
+        },
+        "photo": "ph-b-combien-acompte-travaux-2.webp",
+        "cadrage": "50% 50%"
+      },
+      {
+        "titre": "Le bon pourcentage dépend du client.",
+        "em": "du client",
+        "dim": "",
+        "texte": "<p>Un client déjà venu, qui a toujours réglé à l'heure, n'appelle pas le même acompte qu'une société inscrite au registre le mois dernier. Son âge, son activité, ses délais habituels pèsent au moins autant que la nature du chantier.</p><p>C'est pour cela qu'à chaque devis importé, un outil d'aide à la décision peut afficher un score sur 100, un niveau de risque (faible, modéré, élevé) et un acompte conseillé. <strong>Egicore n'est pas une société de notation : le score est un repère pour choisir le montant à faire déposer, pas une garantie. C'est vous qui décidez.</strong></p>",
+        "points": [
+          "Un client connu n'est pas un inconnu",
+          "Le score donne un repère",
+          "Vous gardez la décision"
+        ],
+        "carte": {
+          "entete": "Devis D-3240 · 19 200 €",
+          "logo": "SARL Berthelot BTP",
+          "lignes": [
+            {
+              "b": "Score de solvabilité",
+              "small": "Risque modéré",
+              "em": "72 / 100"
+            },
+            {
+              "b": "Délai de paiement",
+              "small": "Habituel sur ses factures",
+              "em": "18 jours"
+            },
+            {
+              "b": "Acompte conseillé",
+              "small": "Repère, votre choix",
+              "em": "30 %",
+              "fort": true
+            }
+          ]
+        },
+        "photo": "ph-b-combien-acompte-travaux-3.webp",
+        "cadrage": "50% 50%"
+      },
+      {
+        "titre": "Déposé avant, versé au moment prévu.",
+        "em": "Déposé",
+        "dim": "Pas encaissé.",
+        "texte": "<p>Un acompte classique arrive sur le compte de l'entreprise dès la signature. Si quelque chose arrête le chantier, le client doit réclamer son argent. C'est pour cela que beaucoup hésitent à verser 30 % à une entreprise qu'ils ne connaissent pas, et que le devis se perd souvent au moment de l'acompte.</p><p>Avec Egicore, le client dépose l'acompte avant le démarrage. L'argent est gardé en sécurité chez un établissement de paiement, puis versé à l'entreprise au moment prévu sur le devis. En cas de désaccord, il ne bouge pas et un médiateur tranche, sans frais. <a href=\"comment-ca-marche\">Voir comment ça se passe, pas à pas</a>.</p><p>Côté client, si l'acompte demandé vous semble élevé pour une entreprise que vous découvrez, <a href=\"achat-recommander\">proposez à votre artisan de passer par Egicore</a>. Même logique <a href=\"metier-btp\">côté artisans du bâtiment</a> et <a href=\"achat-metier-btp\">côté clients</a>.</p>",
+        "points": [
+          "Classique : encaissé à la signature",
+          "Déposé : gardé en sécurité",
+          "Désaccord : médiation à 0 €"
+        ],
+        "carte": {
+          "entete": "Avec Egicore",
+          "logo": "Devis D-3240",
+          "lignes": [
+            {
+              "b": "Acompte de 30 %",
+              "small": "Avant le démarrage",
+              "em": "Déposé",
+              "fort": true
+            },
+            {
+              "b": "Gardé en sécurité",
+              "small": "Jusqu'au versement",
+              "em": "5 760 €"
+            },
+            {
+              "b": "En cas de litige",
+              "small": "Médiation",
+              "em": "0 €"
+            }
+          ]
+        },
+        "photo": "ph-b-combien-acompte-travaux-4.webp",
+        "cadrage": "50% 50%"
+      }
+    ],
+    "faq": [
+      {
+        "q": "Combien d'acompte pour des travaux ?",
+        "r": "Aucun minimum ni maximum n'est fixé par la loi. L'usage est de 20 à 30 % du devis (réponse du gouvernement à la question écrite n° 7506, Journal officiel du 9 décembre 2025). Faire payer la totalité avant le démarrage est jugé excessif."
+      },
+      {
+        "q": "Peut-on demander plus de 30 % d'acompte ?",
+        "r": "Oui, tant que c'est écrit sur le devis signé et que ce n'est pas la totalité. Pour du sur-mesure, l'acompte couvre au moins ce que l'entreprise commande chez son fournisseur avant de poser."
+      },
+      {
+        "q": "Un artisan peut-il demander la totalité avant les travaux ?",
+        "r": "La réponse officielle à la question écrite n° 7506 indique que le paiement de l'intégralité avant le début de la prestation paraît excessif et peut entraîner un déséquilibre significatif ; une telle clause peut être réputée non écrite."
+      },
+      {
+        "q": "Peut-on se fier au score affiché par Egicore pour fixer l'acompte ?",
+        "r": "C'est un repère, pas une garantie. Egicore n'est pas une société de notation : le score aide à choisir le montant à faire déposer, la décision reste la vôtre."
+      }
+    ],
+    "sources": "Source : <a href=\"https://www.assemblee-nationale.fr/dyn/17/questions/QANR5L17QE7506\">question écrite n° 7506, Assemblée nationale, réponse publiée au Journal officiel le 9 décembre 2025</a>."
+  },
+  {
     "slug": "virement-instantane-annuler",
     "title": "Virement instantané : peut-on l'annuler ?",
     "excerpt": "Non. Dès que votre banque reçoit l'ordre, le virement instantané est irrévocable. Aucun rappel possible : l'argent part en quelques secondes.",

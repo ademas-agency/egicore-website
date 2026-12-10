@@ -1,5 +1,180 @@
 [
   {
+    "slug": "cheque-de-banque-vrai-ou-faux",
+    "title": "Chèque de banque : comment savoir s'il est vrai ?",
+    "excerpt": "Un vrai chèque a un filigrane au dos. Pour en être sûr, appelez la banque émettrice sur un numéro trouvé vous-même, jamais celui écrit sur le chèque.",
+    "category": "Guide",
+    "date": "10 décembre 2026",
+    "isoDate": "2026-12-10",
+    "modifie": "2026-12-10",
+    "readTime": 6,
+    "author": "Egicore",
+    "content": "",
+    "fil": "Paiement",
+    "essentiel": "<strong>Un vrai chèque de banque a un filigrane « CHEQUE DE BANQUE » intégré au papier, lisible au dos par transparence.</strong> Pour en être sûr, appelez la banque émettrice sur un numéro que vous avez trouvé vous-même (annuaire, site officiel), jamais celui écrit sur le chèque.",
+    "chapitres": [
+      {
+        "titre": "À quoi ressemble un vrai chèque de banque.",
+        "em": "un vrai chèque de banque",
+        "dim": "",
+        "texte": "<p>Un vrai chèque de banque a un filigrane de sécurité. <strong>Le motif est intégré au papier et non pas imprimé</strong>. Il couvre une grande partie de la surface et comporte la mention « CHEQUE DE BANQUE », lisible au dos du chèque (<a href=\"https://www.lesclesdelabanque.com/particulier/recevoir-cheque-de-banque/\">Les clés de la banque, Fédération bancaire française</a>).</p><p>Ce filigrane est facile à reconnaître à l'œil nu par transparence. Il est bordé en haut et en bas par deux flammes rayées, avec sur les côtés deux semeuses dont les parties claires et sombres du dessin de l'une sont inversées. Un chèque sans ce filigrane, ou dont le motif semble seulement imprimé par-dessus, n'est pas un vrai chèque de banque.</p><p>Même avec le bon filigrane, soyez attentif aux signes visibles : couleurs altérées, taches, traces de grattage ou d'effacement, deux écritures différentes sur le même chèque. En cas de doute, reportez la remise du bien et effectuez les vérifications nécessaires.</p>",
+        "points": [
+          "Filigrane intégré au papier",
+          "Mention « CHEQUE DE BANQUE » au dos",
+          "Attention aux ratures et aux couleurs altérées"
+        ],
+        "carte": {
+          "entete": "Le filigrane",
+          "logo": "Au dos du chèque",
+          "lignes": [
+            {
+              "b": "Mention à chercher",
+              "small": "Au dos, par transparence",
+              "em": "CHEQUE DE BANQUE",
+              "fort": true
+            },
+            {
+              "b": "Fabrication",
+              "small": "Sécurité",
+              "em": "Intégrée au papier"
+            },
+            {
+              "b": "Motif seulement imprimé",
+              "small": "Ou absent",
+              "em": "Ce n'est pas un vrai"
+            }
+          ]
+        },
+        "photo": "ph-b-cheque-de-banque-vrai-ou-faux-1.webp",
+        "cadrage": "50% 50%"
+      },
+      {
+        "titre": "Appelez la banque qui l'a émis.",
+        "em": "la banque",
+        "dim": "Pas le numéro du chèque.",
+        "texte": "<p>Le filigrane rassure, mais ne suffit pas. L'étape qui compte vraiment, c'est d'<strong>appeler la banque émettrice</strong> pour qu'elle confirme qu'elle a bien émis ce chèque, pour ce montant et à votre nom.</p><p>« Attention : n'utilisez pas le numéro de téléphone inscrit sur le chèque, car si c'est un faux chèque, le numéro est certainement celui d'un complice » prévient Les clés de la banque. Vous cherchez vous-même le numéro de l'agence : annuaire, site officiel de la banque, moteur de recherche. Pas celui transmis par l'acheteur, pas celui écrit sur le chèque.</p><p>Aucun site public ne permet de vérifier un chèque de banque à partir d'une photo ou d'un numéro. Le seul fichier officiel, <a href=\"https://www.service-public.gouv.fr/particuliers/vosdroits/F21131\">Vérifiance-FNCI</a>, est un abonnement réservé aux commerçants, géré par la Banque de France.</p>",
+        "points": [
+          "Un numéro trouvé par vos moyens",
+          "Jamais celui inscrit sur le chèque",
+          "Faire confirmer montant et bénéficiaire"
+        ],
+        "carte": {
+          "entete": "Avant de livrer",
+          "logo": "Appel de vérification",
+          "lignes": [
+            {
+              "b": "Appel à la banque",
+              "small": "Émettrice du chèque",
+              "em": "Oui, systématique"
+            },
+            {
+              "b": "Numéro à utiliser",
+              "small": "Annuaire, site officiel",
+              "em": "Trouvé par vous",
+              "fort": true
+            },
+            {
+              "b": "Numéro écrit sur le chèque",
+              "small": "Risque de complice",
+              "em": "Jamais"
+            }
+          ]
+        },
+        "photo": "ph-b-cheque-de-banque-vrai-ou-faux-2.webp",
+        "cadrage": "50% 50%"
+      },
+      {
+        "titre": "Attendez l'argent sur votre compte.",
+        "em": "l'argent sur votre compte",
+        "dim": "Avant de livrer.",
+        "texte": "<p>Un chèque remis n'est pas un chèque encaissé. Entre les deux, il peut encore être rejeté, même après confirmation au guichet. Pour une <a href=\"metier-vehicules\">vente de véhicule</a> à 28 000 € ou une <a href=\"metier-machines-occasion\">machine d'occasion</a> à 48 000 €, c'est souvent là que la fraude est découverte, trop tard.</p><p>Le conseil officiel est clair : « Idéalement, encaissez le chèque de banque immédiatement sans attendre la fin de validité du chèque. Si c'est possible, attendez que l'argent soit bien sur votre compte avant de vous séparer du bien vendu » (Les clés de la banque). La validité du chèque est de 1 an et 8 jours à compter de la date d'émission : vous avez le temps de vérifier.</p><p>Si l'acheteur s'impatiente et pousse à livrer tout de suite, c'est un signal. Un acheteur honnête comprendra qu'on prenne quelques jours pour être sûr.</p>",
+        "points": [
+          "Déposer le chèque tout de suite",
+          "Attendre que l'argent soit sur le compte",
+          "L'impatience de l'acheteur est un signal"
+        ],
+        "carte": {
+          "entete": "Entre le chèque et la livraison",
+          "logo": "Les bons réflexes",
+          "lignes": [
+            {
+              "b": "Dépôt du chèque",
+              "small": "À faire sans attendre",
+              "em": "Immédiat"
+            },
+            {
+              "b": "Validité du chèque",
+              "small": "À compter de l'émission",
+              "em": "1 an et 8 jours"
+            },
+            {
+              "b": "Livrer avant l'encaissement",
+              "small": "Sur une grosse somme",
+              "em": "À éviter",
+              "fort": true
+            }
+          ]
+        },
+        "photo": "ph-b-cheque-de-banque-vrai-ou-faux-3.webp",
+        "cadrage": "50% 50%"
+      },
+      {
+        "titre": "L'argent déposé avant la livraison.",
+        "em": "déposé avant",
+        "dim": "",
+        "texte": "<p>Avec Egicore, pas de chèque à vérifier. Le client dépose le montant <strong>depuis sa propre banque</strong> (virement ou Pay by Bank), sur un lien qui commence par egicore.fr. L'argent est gardé en sécurité chez un établissement de paiement. Vous le voyez déposé avant d'organiser la livraison.</p><p>Au moment prévu sur le devis — à la livraison du véhicule, à l'enlèvement de la machine — l'argent est versé. En cas de désaccord, il ne bouge pas et un médiateur tranche, sans frais. Vous gardez le contrôle du moment de la livraison, et le client sait exactement où est son argent. <a href=\"securite\">Les règles de sécurité d'Egicore</a>.</p>",
+        "points": [
+          "Dépôt depuis la banque du client",
+          "Gardé en sécurité avant la livraison",
+          "Versé au moment prévu sur le devis"
+        ],
+        "carte": {
+          "entete": "Avec Egicore",
+          "logo": "Lien egicore.fr/p/…",
+          "lignes": [
+            {
+              "b": "1. Dépôt du client",
+              "small": "Depuis sa banque",
+              "em": "Avant la livraison",
+              "fort": true
+            },
+            {
+              "b": "2. Gardé en sécurité",
+              "small": "Établissement de paiement",
+              "em": "Jusqu'à la livraison"
+            },
+            {
+              "b": "3. Versement",
+              "small": "Au moment prévu au devis",
+              "em": "Sans chèque"
+            }
+          ]
+        },
+        "photo": "ph-b-cheque-de-banque-vrai-ou-faux-4.webp",
+        "cadrage": "50% 50%"
+      }
+    ],
+    "faq": [
+      {
+        "q": "Chèque de banque : comment savoir s'il est vrai ?",
+        "r": "Vérifiez d'abord le filigrane « CHEQUE DE BANQUE », intégré au papier et lisible au dos par transparence. Puis appelez la banque émettrice sur un numéro que vous avez trouvé vous-même (annuaire, site officiel), jamais celui écrit sur le chèque. N'achevez la livraison qu'une fois l'argent sur votre compte."
+      },
+      {
+        "q": "Un chèque de banque peut-il être faux ?",
+        "r": "Oui. Les faux chèques imitent le format officiel mais sans le filigrane intégré au papier ni la mention au dos. Seul un appel à la banque émettrice, sur un numéro trouvé indépendamment du chèque, confirme qu'il a bien été émis."
+      },
+      {
+        "q": "Peut-on vérifier un chèque de banque en ligne ?",
+        "r": "Non. Aucun site public ne permet de vérifier un chèque de banque à partir d'une photo ou d'un numéro. Le seul fichier officiel, Vérifiance-FNCI, est un abonnement réservé aux commerçants, géré par la Banque de France."
+      },
+      {
+        "q": "Faut-il attendre avant de livrer un bien payé par chèque de banque ?",
+        "r": "Oui. Le conseil officiel est d'attendre que l'argent soit bien sur votre compte avant de vous séparer du bien vendu. Entre la remise du chèque et son encaissement, il peut encore être rejeté."
+      }
+    ],
+    "sources": "Sources : <a href=\"https://www.lesclesdelabanque.com/particulier/recevoir-cheque-de-banque/\">Les clés de la banque (Fédération bancaire française), Recevoir un chèque de banque en paiement, consulté le 7 décembre 2026</a> ; <a href=\"https://www.service-public.gouv.fr/particuliers/vosdroits/F21131\">Service-public.gouv.fr, Fichier national des chèques irréguliers (FNCI), consulté le 7 décembre 2026</a>."
+  },
+  {
     "slug": "sequestre-desaccord-livraison",
     "title": "Séquestre : que se passe-t-il en cas de désaccord ?",
     "excerpt": "Vous signalez le problème sous 7 jours. L'argent reste chez le séquestre, un médiateur regarde les deux côtés et tranche, sans frais.",

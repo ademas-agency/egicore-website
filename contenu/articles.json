@@ -1,5 +1,184 @@
 [
   {
+    "slug": "sequestre-desaccord-livraison",
+    "title": "Séquestre : que se passe-t-il en cas de désaccord ?",
+    "excerpt": "Vous signalez le problème sous 7 jours. L'argent reste chez le séquestre, un médiateur regarde les deux côtés et tranche, sans frais.",
+    "category": "Guide",
+    "date": "10 décembre 2026",
+    "isoDate": "2026-12-10",
+    "modifie": "2026-12-10",
+    "readTime": 5,
+    "author": "Egicore",
+    "content": "",
+    "fil": "Séquestre",
+    "essentiel": "<strong>L'argent reste chez le séquestre tant que le désaccord n'est pas réglé.</strong> Un médiateur examine les éléments des deux côtés et tranche, sans frais pour l'acheteur ni pour le vendeur.",
+    "chapitres": [
+      {
+        "titre": "Les sept jours après la livraison.",
+        "em": "sept jours",
+        "dim": "",
+        "texte": "<p>À la fin de la livraison ou du chantier, l'acheteur ouvre la page qui lui a été envoyée et répond à une question simple : « est-ce que c'est conforme ? ». Il a <strong>sept jours</strong> pour valider ou signaler un problème.</p><p>Pas de réponse au bout de sept jours ? Le dépôt considère que la livraison est bonne et l'argent est versé au professionnel. Un problème est signalé ? L'argent ne bouge pas et une discussion s'ouvre entre les deux côtés. Pour comprendre les étapes une à une, voir <a href=\"comment-ca-marche\">le parcours côté entreprise</a> et <a href=\"achat-comment-ca-marche\">le parcours côté acheteur</a>.</p><p>Ces sept jours apparaissent sur le devis et sur le reçu que l'acheteur reçoit au moment du dépôt. Les deux parties connaissent donc la règle avant de commencer.</p>",
+        "points": [
+          "L'acheteur a 7 jours pour répondre",
+          "Pas de réponse = livraison validée",
+          "Un problème signalé = l'argent ne bouge pas"
+        ],
+        "carte": {
+          "entete": "Après la livraison",
+          "logo": "Délai de validation",
+          "lignes": [
+            {
+              "b": "Pour valider",
+              "small": "Depuis la page acheteur",
+              "em": "7 jours"
+            },
+            {
+              "b": "Sans réponse",
+              "small": "À la fin des 7 jours",
+              "em": "Livraison validée"
+            },
+            {
+              "b": "Problème signalé",
+              "small": "Un clic suffit",
+              "em": "L'argent ne bouge pas",
+              "fort": true
+            }
+          ]
+        },
+        "photo": "ph-b-sequestre-desaccord-livraison-1.webp",
+        "cadrage": "50% 50%"
+      },
+      {
+        "titre": "L'argent reste où il est.",
+        "em": "reste où il est",
+        "dim": "",
+        "texte": "<p>Au moment du désaccord, l'argent est encore chez le séquestre : un établissement de paiement, séparé des comptes de l'acheteur et du vendeur. Personne n'y a accès tant que le désaccord n'est pas tranché — ni l'acheteur, ni le vendeur.</p><p>C'est différent d'un acompte encaissé. Un acompte classique est déjà sur le compte de l'entreprise : si la livraison coince, l'acheteur doit le réclamer. Avec un dépôt, l'argent est gardé en sécurité ; il ne part d'un côté ou de l'autre qu'une fois la médiation tranchée. Pour aller plus loin, la page <a href=\"securite\">sécurité</a> explique où est l'argent et qui le garde.</p><p>Ce temps « pendant lequel rien ne se passe » est précieux : il laisse le temps de discuter sans la pression d'un remboursement à courir derrière.</p>",
+        "points": [
+          "Argent gardé par un établissement de paiement",
+          "Personne n'y accède avant la décision",
+          "Ni remboursement à courir, ni avance à faire"
+        ],
+        "carte": {
+          "entete": "Pendant le désaccord",
+          "logo": "Fonds déposés",
+          "lignes": [
+            {
+              "b": "L'argent",
+              "small": "Chez le séquestre",
+              "em": "Ne bouge pas",
+              "fort": true
+            },
+            {
+              "b": "Pour l'acheteur",
+              "small": "Rien à réclamer",
+              "em": "Gardé en sécurité"
+            },
+            {
+              "b": "Pour le vendeur",
+              "small": "Rien à avancer",
+              "em": "Toujours là"
+            }
+          ]
+        },
+        "photo": "ph-b-sequestre-desaccord-livraison-2.webp",
+        "cadrage": "50% 50%"
+      },
+      {
+        "titre": "Les éléments utiles, des deux côtés.",
+        "em": "des deux côtés",
+        "dim": "",
+        "texte": "<p>Un désaccord se règle d'autant plus vite que les deux parties ont gardé des éléments précis. Au moment de la commande, on garde le devis signé, avec le montant, la date, la description de ce qui est prévu et les délais. À la livraison, on garde le bon de livraison signé par l'acheteur et des photos prises au moment de la remise.</p><p>Les photos valent davantage quand elles sont horodatées et datées du jour de la remise. Pour les travaux, on prend quelques photos avant le démarrage, pendant le chantier et à la fin. Pour une livraison, on photographie le colis fermé et son contenu. Les échanges (courriels, SMS, messages) comptent aussi, gardés dans le fil original.</p><p>La <a href=\"https://www.justice.fr/resolution-amiable-litige/mediation\">médiation</a> s'appuie sur ces éléments, pas sur la parole de chacun. Plus ils sont clairs, plus la décision est rapide.</p>",
+        "points": [
+          "Devis signé, bon de livraison signé",
+          "Photos horodatées avant, pendant, après",
+          "Courriels et SMS gardés dans le fil"
+        ],
+        "carte": {
+          "entete": "À garder, des deux côtés",
+          "logo": "Éléments utiles",
+          "lignes": [
+            {
+              "b": "Devis signé",
+              "small": "Montant, date, objet",
+              "em": "Essentiel",
+              "fort": true
+            },
+            {
+              "b": "Bon de livraison",
+              "small": "Signé à la remise",
+              "em": "Essentiel"
+            },
+            {
+              "b": "Photos horodatées",
+              "small": "Avant, pendant, après",
+              "em": "Utiles"
+            }
+          ]
+        },
+        "photo": "ph-b-sequestre-desaccord-livraison-3.webp",
+        "cadrage": "50% 50%"
+      },
+      {
+        "titre": "Le médiateur. Sans frais.",
+        "em": "Sans frais",
+        "dim": "",
+        "texte": "<p>Quand les deux côtés n'arrivent pas à s'accorder, un médiateur indépendant est saisi. Il regarde les éléments de chacun : le devis signé, le bon de livraison, les photos, les échanges. Il propose une décision en s'appuyant sur ce qui est écrit et visible.</p><p>D'après <a href=\"https://www.justice.fr/resolution-amiable-litige/mediation\">justice.fr</a>, « vous pouvez bénéficier gratuitement des services d'un médiateur de la consommation pour résoudre de manière amiable un différend qui vous oppose à un professionnel ». Chez Egicore, la médiation est gratuite pour l'acheteur comme pour le vendeur : personne ne paie pour être entendu.</p><p>Si vous êtes acheteur, vous pouvez <a href=\"achat-recommander\">proposer Egicore à votre artisan ou à votre vendeur</a> avant la signature du devis. Le dépôt rassure votre entreprise, et si un désaccord arrive, la discussion se fait dans ce cadre.</p>",
+        "points": [
+          "Médiateur indépendant",
+          "Décision selon les éléments écrits et visibles",
+          "Médiation gratuite pour les deux côtés"
+        ],
+        "carte": {
+          "entete": "Comment ça se passe",
+          "logo": "3 étapes",
+          "lignes": [
+            {
+              "b": "1. Vous signalez",
+              "small": "Dans vos 7 jours",
+              "em": "Un clic"
+            },
+            {
+              "b": "2. On examine",
+              "small": "Devis, bon, photos",
+              "em": "Les deux côtés"
+            },
+            {
+              "b": "3. Décision",
+              "small": "Par le médiateur",
+              "em": "Sans frais",
+              "fort": true
+            }
+          ]
+        },
+        "photo": "ph-b-sequestre-desaccord-livraison-4.webp",
+        "cadrage": "50% 50%"
+      }
+    ],
+    "faq": [
+      {
+        "q": "Compte séquestre : que se passe-t-il en cas de litige ?",
+        "r": "L'argent reste chez le séquestre tant que le désaccord n'est pas réglé. Un médiateur examine les éléments des deux côtés (devis signé, bon de livraison, photos, échanges) et tranche, sans frais pour l'acheteur ni pour le vendeur."
+      },
+      {
+        "q": "Combien de temps l'acheteur a-t-il pour signaler un problème ?",
+        "r": "Sept jours après la livraison ou la fin du chantier. Sans réponse au bout de sept jours, la livraison est considérée comme validée et l'argent est versé au professionnel. Ce délai est écrit sur le devis et visible des deux côtés dès le départ."
+      },
+      {
+        "q": "Qui paie la médiation en cas de désaccord ?",
+        "r": "Personne, du côté de l'acheteur comme du vendeur. D'après justice.fr, la médiation de la consommation est gratuite pour résoudre à l'amiable un différend avec un professionnel."
+      },
+      {
+        "q": "Que faut-il garder pour défendre son dossier ?",
+        "r": "Le devis signé, le bon de livraison signé à la remise, des photos horodatées (avant, pendant, après pour un chantier ; colis fermé et contenu pour une livraison), et les échanges écrits (courriels, SMS). Plus ces éléments sont clairs, plus la médiation est rapide."
+      },
+      {
+        "q": "Peut-on signaler un problème après les sept jours ?",
+        "r": "Passé sept jours sans réponse, l'argent est versé au professionnel. L'acheteur garde ses droits habituels (garantie légale, vices cachés), mais l'argent n'est plus chez le séquestre. C'est pour cela que ces sept jours comptent."
+      }
+    ],
+    "sources": "Sources : <a href=\"https://www.justice.fr/resolution-amiable-litige/mediation\">justice.fr, « La médiation »</a>."
+  },
+  {
     "slug": "combien-acompte-travaux",
     "title": "Combien d'acompte pour des travaux ?",
     "excerpt": "Pas de minimum ni de maximum fixé par la loi. L'usage est de 20 à 30 % du devis, davantage pour le sur-mesure. Le bon montant dépend du client.",

@@ -1,5 +1,219 @@
 [
   {
+    "slug": "acompte-verse-artisan-ne-vient-pas",
+    "title": "Acompte versé, l'artisan ne vient pas : que faire ?",
+    "excerpt": "Lettre recommandée, mise en demeure, conciliateur de justice gratuit : les étapes officielles quand l'acompte est versé mais rien ne démarre.",
+    "category": "Juridique",
+    "date": "14 décembre 2026",
+    "isoDate": "2026-12-14",
+    "modifie": "2026-12-14",
+    "readTime": 7,
+    "author": "Egicore",
+    "content": "",
+    "fil": "Travaux",
+    "essentiel": "<strong>Fixez un nouveau délai raisonnable par lettre recommandée, puis annulez le contrat si rien ne vient.</strong> Un conciliateur de justice, gratuit, règle ensuite la plupart des litiges sous 5 000 € avant toute saisine du tribunal.",
+    "chapitres": [
+      {
+        "titre": "Trente jours. Un délai par défaut.",
+        "em": "Trente jours",
+        "dim": "",
+        "texte": "<p>Quand votre devis fixe une date, c'est elle qui compte. Si aucune date n'est écrite, le Code de la consommation prévoit un délai par défaut : le professionnel doit exécuter la prestation au plus tard 30 jours après la commande.</p><p>Passé ce délai, vous pouvez agir. La règle est la même pour des travaux à domicile, un meuble sur mesure ou une pose de pompe à chaleur. Le devis signé reste le premier document que le conciliateur ou le juge regardera : la date de démarrage, la date de fin et ce que paie l'acompte doivent y être écrits noir sur blanc.</p>",
+        "points": [
+          "La date du devis fait foi",
+          "Sinon, 30 jours après la commande",
+          "Gardez le devis et les preuves de versement"
+        ],
+        "carte": {
+          "entete": "Ce que dit la loi",
+          "logo": "Code de la consommation",
+          "lignes": [
+            {
+              "b": "Date sur le devis",
+              "small": "Elle fait foi",
+              "em": "Prioritaire"
+            },
+            {
+              "b": "Sinon",
+              "small": "Délai par défaut",
+              "em": "30 jours",
+              "fort": true
+            },
+            {
+              "b": "Passé ce délai",
+              "small": "Vous pouvez agir",
+              "em": "Mise en demeure"
+            }
+          ]
+        },
+        "photo": "ph-b-acompte-verse-artisan-ne-vient-pas-1.webp",
+        "cadrage": "50% 50%"
+      },
+      {
+        "titre": "Écrire, puis mettre en demeure.",
+        "em": "mettre en demeure",
+        "dim": "",
+        "texte": "<p>Commencez par un email ou un appel : un simple oubli, un retard de matériaux ou un chantier précédent qui déborde expliquent parfois la situation. Fixez une nouvelle date par écrit. Si rien ne bouge, envoyez une lettre recommandée avec accusé de réception. Elle rappelle le devis, la date passée, et fixe un nouveau délai raisonnable pour démarrer.</p><p>C'est la <strong>mise en demeure</strong>. Si le nouveau délai expire sans aucune action, vous pouvez annuler le contrat par un second courrier recommandé. L'entreprise doit alors vous rembourser l'acompte dans les 14 jours calendaires qui suivent l'annulation (<a href=\"https://www.service-public.gouv.fr/particuliers/vosdroits/F10037\">service-public.gouv.fr</a>).</p><p>Gardez tout : SMS, devis, factures, preuves de virement, échanges. Ce dossier servira au conciliateur de justice, puis au juge si nécessaire.</p>",
+        "points": [
+          "D'abord un rappel, puis la recommandée",
+          "Un nouveau délai raisonnable, par écrit",
+          "Remboursement sous 14 jours après annulation"
+        ],
+        "carte": {
+          "entete": "La lettre recommandée",
+          "logo": "service-public.gouv.fr",
+          "lignes": [
+            {
+              "b": "Un rappel",
+              "small": "Email ou appel",
+              "em": "D'abord"
+            },
+            {
+              "b": "Mise en demeure",
+              "small": "Recommandée A/R",
+              "em": "Nouveau délai",
+              "fort": true
+            },
+            {
+              "b": "Remboursement",
+              "small": "Si annulation",
+              "em": "14 jours"
+            }
+          ]
+        },
+        "photo": "ph-b-acompte-verse-artisan-ne-vient-pas-2.webp",
+        "cadrage": "50% 50%"
+      },
+      {
+        "titre": "Un conciliateur de justice. Gratuit.",
+        "em": "Gratuit",
+        "dim": "",
+        "texte": "<p>Pour la plupart des litiges de travaux, il faut passer par un conciliateur de justice avant toute saisine du tribunal : c'est obligatoire dès que la demande porte sur une somme inférieure ou égale à 5 000 €. Et c'est gratuit pour les deux parties.</p><p>La saisine se fait en ligne sur <a href=\"https://www.service-public.gouv.fr/particuliers/vosdroits/F1736\">service-public.gouv.fr</a>. Le conciliateur convoque les deux parties, écoute chacun, et peut rédiger un constat d'accord qui a la force d'un jugement.</p><p>Beaucoup de dossiers se règlent à cette étape : l'artisan reprend les travaux ou rembourse l'acompte. Sans accord, le constat vous ouvre la porte du tribunal judiciaire.</p>",
+        "points": [
+          "Gratuit pour les deux parties",
+          "Passage obligatoire pour les litiges ≤ 5 000 €",
+          "Un constat d'accord vaut jugement"
+        ],
+        "carte": {
+          "entete": "Conciliateur de justice",
+          "logo": "service-public.gouv.fr",
+          "lignes": [
+            {
+              "b": "Coût",
+              "small": "Pour les deux parties",
+              "em": "Gratuit",
+              "fort": true
+            },
+            {
+              "b": "Litiges ≤ 5 000 €",
+              "small": "Avant tribunal",
+              "em": "Obligatoire"
+            },
+            {
+              "b": "Saisine",
+              "small": "En ligne",
+              "em": "Formulaire officiel"
+            }
+          ]
+        },
+        "photo": "ph-b-acompte-verse-artisan-ne-vient-pas-3.webp",
+        "cadrage": "50% 50%"
+      },
+      {
+        "titre": "Petite créance. Le commissaire.",
+        "em": "Le commissaire",
+        "dim": "",
+        "texte": "<p>Si votre acompte n'est pas remboursé et que le litige ne dépasse pas 5 000 €, il existe une procédure simplifiée via un commissaire de justice. Le commissaire envoie une proposition écrite à l'entreprise ; elle dispose d'un délai d'un mois pour accepter ou refuser (<a href=\"https://entreprendre.service-public.gouv.fr/vosdroits/F38307\">entreprendre.service-public.gouv.fr</a>).</p><p>Si l'entreprise accepte, le commissaire obtient un titre exécutoire sans passer devant un juge. Si elle refuse, il reste l'injonction de payer ou le tribunal judiciaire. Les frais sont avancés par le demandeur (quelques dizaines d'euros, plus des émoluments) et peuvent être réclamés ensuite.</p><p>La démarche prend du temps, et l'issue dépend de la situation de l'entreprise. L'acompte versé est devenu une créance à récupérer : c'est tout le problème.</p>",
+        "points": [
+          "Procédure simplifiée jusqu'à 5 000 €",
+          "Un mois pour la réponse de l'entreprise",
+          "Un titre exécutoire sans passer par un juge, en cas d'accord"
+        ],
+        "carte": {
+          "entete": "Procédure simplifiée",
+          "logo": "Commissaire de justice",
+          "lignes": [
+            {
+              "b": "Créance",
+              "small": "Montant maximum",
+              "em": "≤ 5 000 €"
+            },
+            {
+              "b": "Débiteur",
+              "small": "Pour répondre",
+              "em": "1 mois",
+              "fort": true
+            },
+            {
+              "b": "Si accord",
+              "small": "Sans juge",
+              "em": "Titre exécutoire"
+            }
+          ]
+        },
+        "photo": "ph-b-acompte-verse-artisan-ne-vient-pas-4.webp",
+        "cadrage": "50% 50%"
+      },
+      {
+        "titre": "La prochaine fois. Déposez l'acompte.",
+        "em": "Déposez",
+        "dim": "",
+        "texte": "<p>La prochaine fois, prenez les choses à l'envers : au lieu de verser l'acompte sur le compte de l'artisan, déposez-le chez Egicore. Le montant est gardé en sécurité par un établissement de paiement, puis versé à l'entreprise au moment prévu sur le devis (<a href=\"achat-comment-ca-marche\">voir le fonctionnement</a>). Le démarrage débloque l'acompte, la fin de chantier débloque le solde.</p><p>Vous n'avancez rien de plus qu'avec un acompte classique, mais l'artisan sait que l'argent est là avant de commander les matériaux, et vous savez où il est tant qu'il n'est pas versé. En cas de désaccord, l'argent ne bouge pas : un médiateur tranche, sans frais.</p><p><strong>Proposez Egicore à votre artisan</strong> : il reçoit un lien à ajouter à ses devis, en deux minutes, <a href=\"achat-recommander\">depuis cette page</a>.</p>",
+        "points": [
+          "L'acompte est déposé, pas encaissé",
+          "Versé à l'artisan au moment prévu sur le devis",
+          "En cas de désaccord, un médiateur sans frais"
+        ],
+        "carte": {
+          "entete": "Avec Egicore",
+          "logo": "Devis D-1247",
+          "lignes": [
+            {
+              "b": "Acompte",
+              "small": "Avant le démarrage",
+              "em": "2 550 € déposés",
+              "fort": true
+            },
+            {
+              "b": "Versé à l'artisan",
+              "small": "Au moment prévu",
+              "em": "Pas avant"
+            },
+            {
+              "b": "Désaccord",
+              "small": "Médiation",
+              "em": "Gratuite"
+            }
+          ]
+        },
+        "photo": "ph-b-acompte-verse-artisan-ne-vient-pas-5.webp",
+        "cadrage": "50% 50%"
+      }
+    ],
+    "faq": [
+      {
+        "q": "Acompte versé, l'artisan ne vient pas : que faire ?",
+        "r": "Commencez par un email ou un appel, puis envoyez une lettre recommandée mettant en demeure l'artisan d'intervenir dans un nouveau délai raisonnable. Sans réaction, vous pouvez annuler le contrat ; il doit alors rembourser l'acompte dans les 14 jours calendaires. Pour un litige inférieur ou égal à 5 000 €, passer par un conciliateur de justice, gratuit, est obligatoire avant de saisir le tribunal."
+      },
+      {
+        "q": "Quel délai un artisan a-t-il après la signature du devis ?",
+        "r": "Le devis fait foi : c'est la date qui y est écrite. Si aucune date n'est indiquée, le Code de la consommation prévoit un délai par défaut de 30 jours après la commande (service-public.gouv.fr)."
+      },
+      {
+        "q": "Combien coûte le conciliateur de justice ?",
+        "r": "Rien. Le recours au conciliateur de justice est gratuit pour les deux parties. Il est même obligatoire avant de saisir le tribunal pour les litiges de 5 000 € ou moins."
+      },
+      {
+        "q": "Peut-on récupérer l'acompte sans aller au tribunal ?",
+        "r": "Oui, souvent. Beaucoup de dossiers se règlent devant le conciliateur de justice, gratuitement. Pour les créances jusqu'à 5 000 €, un commissaire de justice peut aussi obtenir un titre exécutoire en un mois, sans passer par un juge, si l'entreprise accepte."
+      },
+      {
+        "q": "Comment éviter que ça recommence au prochain chantier ?",
+        "r": "Proposez à votre artisan un paiement par dépôt : vous déposez l'acompte avant le démarrage, l'argent est gardé en sécurité, puis versé à l'entreprise au moment prévu sur le devis. L'artisan sait que l'argent est là avant de commander les matériaux, vous savez où il est tant qu'il n'est pas versé."
+      }
+    ],
+    "sources": "Sources : <a href=\"https://www.service-public.gouv.fr/particuliers/vosdroits/F10037\">service-public.gouv.fr, délais de livraison et résolution du contrat, 2026</a> ; <a href=\"https://www.service-public.gouv.fr/particuliers/vosdroits/F1736\">service-public.gouv.fr, conciliateur de justice, 2026</a> ; <a href=\"https://entreprendre.service-public.gouv.fr/vosdroits/F38307\">entreprendre.service-public.gouv.fr, procédure simplifiée via commissaire de justice, 2026</a>."
+  },
+  {
     "slug": "cheque-de-banque-vrai-ou-faux",
     "title": "Chèque de banque : comment savoir s'il est vrai ?",
     "excerpt": "Un vrai chèque a un filigrane au dos. Pour en être sûr, appelez la banque émettrice sur un numéro trouvé vous-même, jamais celui écrit sur le chèque.",

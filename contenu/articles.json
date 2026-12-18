@@ -1,5 +1,184 @@
 [
   {
+    "slug": "acompte-liquidation-judiciaire",
+    "title": "L'entreprise est en liquidation judiciaire : l'acompte est-il perdu ?",
+    "excerpt": "L'acompte peut être perdu en cas de liquidation. Pour conserver une chance, déclarez votre créance au liquidateur dans les 2 mois du BODACC.",
+    "category": "Juridique",
+    "date": "18 décembre 2026",
+    "isoDate": "2026-12-18",
+    "modifie": "2026-12-18",
+    "readTime": 6,
+    "author": "Egicore",
+    "content": "",
+    "fil": "Acompte",
+    "essentiel": "<strong>Pas toujours perdu, mais souvent.</strong> Pour avoir une chance de remboursement, déclarez votre créance au liquidateur judiciaire dans un délai de 2 mois à compter de la publication du jugement au BODACC.",
+    "chapitres": [
+      {
+        "titre": "Vous avez versé un acompte.",
+        "em": "versé",
+        "dim": "L'entreprise ferme.",
+        "texte": "<p>L'entreprise à qui vous avez versé un acompte vient d'être placée en liquidation judiciaire par le tribunal. Un avis est publié au <strong>Bulletin officiel des annonces civiles et commerciales (BODACC)</strong>. C'est ce qui lance les délais pour tout le monde.</p><p>Un liquidateur judiciaire prend la main sur l'entreprise. Les comptes bancaires sont bloqués. L'acompte que vous aviez versé est resté sur le compte de l'entreprise : il fait partie de ce que le liquidateur doit répartir entre les créanciers.</p><p>Plus l'acompte est important, commandes <a href=\"achat-metier-sur-mesure\">sur mesure</a> ou chantiers de rénovation en tête, plus la question compte. Pour garder une chance d'être remboursé, il faut vous manifester.</p>",
+        "points": [
+          "Jugement d'ouverture publié au BODACC",
+          "Un liquidateur prend la main",
+          "Les comptes de l'entreprise sont bloqués"
+        ],
+        "carte": {
+          "entete": "Ce qui s'est passé",
+          "logo": "Jugement d'ouverture",
+          "lignes": [
+            {
+              "b": "Acompte versé",
+              "small": "Il y a 3 mois",
+              "em": "5 400 €"
+            },
+            {
+              "b": "Jugement",
+              "small": "Au tribunal",
+              "em": "Liquidation"
+            },
+            {
+              "b": "Avis au BODACC",
+              "small": "Point de départ du délai",
+              "em": "Publié",
+              "fort": true
+            }
+          ]
+        },
+        "photo": "ph-b-acompte-liquidation-judiciaire-1.webp",
+        "cadrage": "50% 50%"
+      },
+      {
+        "titre": "Deux mois pour vous signaler.",
+        "em": "Deux mois",
+        "dim": "À compter du BODACC.",
+        "texte": "<p>Vous disposez d'<strong>un délai de 2 mois</strong> à compter de la publication du jugement d'ouverture au BODACC. C'est ce que rappelle la fiche <a href=\"https://entreprendre.service-public.gouv.fr/vosdroits/F22359\">entreprendre.service-public.gouv.fr</a> : passé ce délai, le créancier est considéré comme « forclos » et sa créance ne sera pas payée.</p><p>La déclaration s'envoie au liquidateur judiciaire, en lettre recommandée avec accusé de réception. Elle indique le montant versé, la date, le devis ou la facture, et joint les justificatifs (RIB, preuve du virement, bon de commande).</p><p>Le BODACC est consultable gratuitement sur bodacc.fr. Vous pouvez y vérifier la date exacte de publication, qui fait partir le délai.</p>",
+        "points": [
+          "2 mois à compter de la publication au BODACC",
+          "Lettre recommandée au liquidateur",
+          "Sans déclaration : forclose, pas de paiement"
+        ],
+        "carte": {
+          "entete": "Déclaration de créance",
+          "logo": "Procédure collective",
+          "lignes": [
+            {
+              "b": "Point de départ",
+              "small": "Publication au BODACC",
+              "em": "Jour J"
+            },
+            {
+              "b": "Délai pour écrire",
+              "small": "Au liquidateur",
+              "em": "2 mois",
+              "fort": true
+            },
+            {
+              "b": "Après le délai",
+              "small": "Pas de paiement",
+              "em": "Forclose"
+            }
+          ]
+        },
+        "photo": "ph-b-acompte-liquidation-judiciaire-2.webp",
+        "cadrage": "50% 50%"
+      },
+      {
+        "titre": "Créancier ordinaire,",
+        "em": "ordinaire",
+        "dim": "après les prioritaires.",
+        "texte": "<p>La réponse du gouvernement à la <a href=\"https://www.assemblee-nationale.fr/dyn/17/questions/QANR5L17QE7506\">question écrite n° 7506</a> est claire : le client qui a versé un acompte « sera considéré comme créancier chirographaire ». Chirographaire veut dire ordinaire : sans privilège particulier.</p><p>Concrètement, le liquidateur paie d'abord les créanciers prioritaires (salaires, URSSAF, impôts), puis les créanciers privilégiés (banques avec hypothèque, nantissement…). Votre acompte vient après, « s'il reste des fonds, après paiement de tous les créanciers prioritaires ».</p><p>En pratique, les chances de remboursement intégral sont faibles. Il faut déclarer, mais sans compter dessus.</p>",
+        "points": [
+          "Chirographaire = sans privilège",
+          "Remboursé après les prioritaires",
+          "Chances de remboursement intégral faibles"
+        ],
+        "carte": {
+          "entete": "L'ordre de paiement",
+          "logo": "Créanciers",
+          "lignes": [
+            {
+              "b": "D'abord",
+              "small": "Salaires, URSSAF, impôts",
+              "em": "Prioritaires"
+            },
+            {
+              "b": "Ensuite",
+              "small": "Hypothèques, nantissements",
+              "em": "Privilégiés"
+            },
+            {
+              "b": "Puis vous",
+              "small": "S'il reste des fonds",
+              "em": "Chirographaire",
+              "fort": true
+            }
+          ]
+        },
+        "photo": "ph-b-acompte-liquidation-judiciaire-3.webp",
+        "cadrage": "50% 50%"
+      },
+      {
+        "titre": "L'acompte, déposé.",
+        "em": "déposé",
+        "dim": "Puis versé au bon moment.",
+        "texte": "<p>La leçon tient en une idée : un acompte versé classiquement passe sur le compte de l'entreprise, et suit son sort si elle ferme. Pour la suite, c'est le moment où l'acompte arrive sur ce compte qui change tout.</p><p>Avec Egicore, <a href=\"achat-tiers-de-confiance\">l'acompte est déposé</a> chez un établissement de paiement, qui le garde jusqu'au démarrage prévu sur le devis. Il n'arrive sur le compte de l'entreprise qu'à ce moment-là. En cas de désaccord, l'argent ne bouge pas et un médiateur tranche, sans frais.</p><p>Avant de verser un acompte à une entreprise que vous ne connaissez pas, <a href=\"achat-recommander\">proposez Egicore à votre artisan ou à votre vendeur</a>.</p>",
+        "points": [
+          "Déposé avant le démarrage",
+          "Versé au moment prévu sur le devis",
+          "Désaccord : médiation à 0 €"
+        ],
+        "carte": {
+          "entete": "Avec Egicore",
+          "logo": "Devis D-2140",
+          "lignes": [
+            {
+              "b": "Acompte de 30 %",
+              "small": "Avant le démarrage",
+              "em": "Déposé",
+              "fort": true
+            },
+            {
+              "b": "Gardé en sécurité",
+              "small": "Jusqu'au démarrage",
+              "em": "5 400 €"
+            },
+            {
+              "b": "En cas de litige",
+              "small": "Médiation",
+              "em": "0 €"
+            }
+          ]
+        },
+        "photo": "ph-b-acompte-liquidation-judiciaire-4.webp",
+        "cadrage": "50% 50%"
+      }
+    ],
+    "faq": [
+      {
+        "q": "Comment récupérer un acompte après une liquidation judiciaire ?",
+        "r": "Il faut déclarer votre créance au liquidateur judiciaire dans un délai de 2 mois à compter de la publication du jugement au BODACC, en lettre recommandée avec accusé de réception, avec le devis ou la facture et la preuve du virement. Sans déclaration, la créance n'est pas prise en compte."
+      },
+      {
+        "q": "L'acompte est-il perdu en cas de liquidation ?",
+        "r": "Souvent oui. Le client qui a versé un acompte est considéré comme créancier chirographaire : il est remboursé après les créanciers prioritaires (salaires, URSSAF, impôts) et seulement s'il reste des fonds. Les chances de remboursement intégral sont faibles."
+      },
+      {
+        "q": "Où trouver la publication au BODACC ?",
+        "r": "Le BODACC est consultable gratuitement sur bodacc.fr. Vous pouvez chercher par nom d'entreprise ou numéro SIREN pour trouver la date exacte de publication du jugement d'ouverture, qui fait partir le délai de 2 mois."
+      },
+      {
+        "q": "Quelle différence entre liquidation et redressement judiciaire ?",
+        "r": "En redressement, l'entreprise poursuit son activité avec un plan. En liquidation, elle cesse son activité. Dans les deux cas, le délai de 2 mois pour déclarer la créance s'applique. Le destinataire change : mandataire judiciaire en redressement, liquidateur en liquidation."
+      },
+      {
+        "q": "Peut-on éviter de perdre un acompte si l'entreprise fait faillite ?",
+        "r": "L'acompte classique passe sur le compte de l'entreprise et suit son sort. Un acompte déposé chez un tiers de confiance reste gardé en sécurité jusqu'au démarrage prévu sur le devis et n'arrive sur le compte de l'entreprise qu'à ce moment-là."
+      }
+    ],
+    "sources": "Sources : <a href=\"https://entreprendre.service-public.gouv.fr/vosdroits/F22359\">Déclarer des créances sur un partenaire commercial en procédure collective, entreprendre.service-public.gouv.fr</a> ; <a href=\"https://www.assemblee-nationale.fr/dyn/17/questions/QANR5L17QE7506\">question écrite n° 7506, Assemblée nationale, réponse publiée au JO le 9 décembre 2025</a>."
+  },
+  {
     "slug": "acompte-verse-artisan-ne-vient-pas",
     "title": "Acompte versé, l'artisan ne vient pas : que faire ?",
     "excerpt": "Lettre recommandée, mise en demeure, conciliateur de justice gratuit : les étapes officielles quand l'acompte est versé mais rien ne démarre.",

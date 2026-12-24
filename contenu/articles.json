@@ -1,5 +1,219 @@
 [
   {
+    "slug": "echeancier-paiement-travaux",
+    "title": "Échéancier de paiement des travaux : acompte, situations, solde",
+    "excerpt": "Un échéancier type : acompte à la commande (20 à 30 %), situations à l'avancement, solde à la réception. Un exemple chiffré pour bâtir le vôtre.",
+    "category": "Guide",
+    "date": "24 décembre 2026",
+    "isoDate": "2026-12-24",
+    "modifie": "2026-12-24",
+    "readTime": 7,
+    "author": "Egicore",
+    "content": "",
+    "fil": "Chantier",
+    "essentiel": "<strong>Trois moments cadrent un échéancier de chantier : l'acompte à la commande, les situations à l'avancement et le solde à la réception.</strong> L'usage, rappelé par le gouvernement, est de demander entre 20 et 30 % à la signature.",
+    "chapitres": [
+      {
+        "titre": "Trois temps : acompte, situations, solde.",
+        "em": "Trois temps",
+        "dim": "",
+        "texte": "<p>Un chantier de 48 000 € HT ne se règle pas en un chèque à la fin. Trois moments structurent l'échéancier : l'<strong>acompte</strong>, versé à la signature pour lancer le chantier et commander les premiers matériaux ; les <strong>situations</strong>, qui sont des factures intermédiaires déclenchées par une étape franchie ; et le <strong>solde</strong>, réglé à la réception des travaux.</p><p>Cette découpe protège les deux côtés. Elle permet au client de payer au fil de ce qui est réellement fait, et à l'entreprise d'encaisser au rythme de ses dépenses. Tous les montants et toutes les étapes sont écrits sur le devis signé : pas de surprise au moment d'envoyer la facture intermédiaire.</p>",
+        "points": [
+          "Acompte à la commande",
+          "Situations au fil du chantier",
+          "Solde à la réception"
+        ],
+        "carte": {
+          "entete": "Chantier D-3014 · 48 000 €",
+          "logo": "Rénovation complète",
+          "lignes": [
+            {
+              "b": "Acompte",
+              "small": "À la signature",
+              "em": "12 000 €"
+            },
+            {
+              "b": "Situations",
+              "small": "Au fil du chantier",
+              "em": "× 2"
+            },
+            {
+              "b": "Solde",
+              "small": "À la réception",
+              "em": "9 600 €",
+              "fort": true
+            }
+          ]
+        },
+        "photo": "ph-b-echeancier-paiement-travaux-1.webp",
+        "cadrage": "50% 50%"
+      },
+      {
+        "titre": "L'acompte,",
+        "em": "L'acompte",
+        "dim": "entre 20 et 30 %.",
+        "texte": "<p>Aucun minimum ni maximum n'est fixé par la loi. En pratique, l'usage est de demander un acompte <strong>entre 20 et 30 %</strong> du total (<a href=\"https://questions.assemblee-nationale.fr/dyn/17/questions/QANR5L17QE7506\">réponse du gouvernement à la question écrite n° 7506, JO du 9 décembre 2025</a>). Sur notre chantier de 48 000 €, cela fait 12 000 € à la signature.</p><p>Deux critères guident le choix. Ce que vous engagez pour démarrer : si vous commandez du sur-mesure ou des matériaux spéciaux, l'acompte couvre au moins cette avance. Ce que vous savez du client : un donneur d'ordre connu paiera un acompte plus bas ; un client que vous découvrez justifie un pourcentage plus proche de 30 %. Tout est écrit sur le devis : montant, date, ce que couvre l'acompte.</p>",
+        "points": [
+          "Usage : 20 à 30 % du devis",
+          "Plus élevé si sur-mesure",
+          "Écrit sur le devis signé"
+        ],
+        "carte": {
+          "entete": "Devis D-3014",
+          "logo": "48 000 € HT",
+          "lignes": [
+            {
+              "b": "Acompte",
+              "small": "25 % du devis",
+              "em": "12 000 €",
+              "fort": true
+            },
+            {
+              "b": "Objet",
+              "small": "Couvert par l'acompte",
+              "em": "Matériaux"
+            },
+            {
+              "b": "Démarrage",
+              "small": "Après versement",
+              "em": "Chantier lancé"
+            }
+          ]
+        },
+        "photo": "ph-b-echeancier-paiement-travaux-2.webp",
+        "cadrage": "50% 50%"
+      },
+      {
+        "titre": "Les situations à l'avancement.",
+        "em": "Les situations",
+        "dim": "",
+        "texte": "<p>Entre l'acompte et le solde, les <strong>situations</strong> sont les factures intermédiaires du chantier. Chacune se déclenche par une étape concrète — pas par une date du calendrier. Pour une construction neuve, l'échéancier légal du contrat de construction de maison individuelle (CCMI) donne un repère officiel : un constructeur ne peut pas demander plus de <strong>15 % à l'ouverture du chantier, 25 % à l'achèvement des fondations, 40 % à l'achèvement des murs, 60 % à la mise hors d'eau, 75 % à l'achèvement des cloisons et à la mise hors d'air, puis 95 % à l'achèvement des travaux d'équipement</strong> (<a href=\"https://www.anil.org/signature-contrat-maison-individuelle/\">ANIL, échéancier CCMI</a>).</p><p>Ce modèle inspire la plupart des chantiers privés. Les étapes sont choisies dans le devis : fin du gros œuvre, pose des menuiseries, mise en service des équipements… Chaque situation donne lieu à une facture qui décrit l'étape atteinte et applique le pourcentage prévu. Sur notre chantier à 48 000 €, deux situations de 25 % et 30 % couvrent le milieu de projet (voir <a href=\"metier-btp\">BTP</a>, <a href=\"metier-macon\">maçonnerie</a>).</p>",
+        "points": [
+          "Facture déclenchée par une étape franchie",
+          "Repère CCMI : 15 / 25 / 40 / 60 / 75 / 95 %",
+          "Chaque étape décrite dans le devis"
+        ],
+        "carte": {
+          "entete": "Chantier D-3014",
+          "logo": "Situations",
+          "lignes": [
+            {
+              "b": "Situation 1",
+              "small": "50 % d'avancement",
+              "em": "12 000 €"
+            },
+            {
+              "b": "Situation 2",
+              "small": "80 % d'avancement",
+              "em": "14 400 €",
+              "fort": true
+            },
+            {
+              "b": "Repère CCMI",
+              "small": "Hors d'eau / hors d'air",
+              "em": "60 % / 75 %"
+            }
+          ]
+        },
+        "photo": "ph-b-echeancier-paiement-travaux-3.webp",
+        "cadrage": "50% 50%"
+      },
+      {
+        "titre": "Le solde à la réception.",
+        "em": "à la réception",
+        "dim": "",
+        "texte": "<p>Le solde est dû quand les travaux sont reçus. La réception, c'est le moment où le client constate que le chantier est terminé, avec ou sans réserves. Sans réserve, il paie le solde dans la foulée. Avec des réserves, il peut retenir une partie pour pousser à la reprise.</p><p>Cette part s'appelle la <strong>retenue de garantie</strong>. La <a href=\"https://www.ffbatiment.fr/gestion-entreprise/passer-executer-un-marche/facturation-paiement/dossier/retenue-de-garantie-differences-marches-publics-prives\">loi du 16 juillet 1971</a> en fixe le plafond : « les paiements des acomptes sur la valeur définitive des marchés de travaux privés […] peuvent être amputés d'une retenue égale au plus à 5 % de leur montant ». Elle n'est pas automatique : elle doit être écrite dans le devis. Sur notre chantier à 48 000 €, cela représente au maximum 2 400 €, consignés chez un tiers jusqu'à la levée des réserves.</p>",
+        "points": [
+          "Solde dû à la réception",
+          "Retenue de garantie : 5 % maximum",
+          "Écrite dans le devis, sinon pas de retenue"
+        ],
+        "carte": {
+          "entete": "Chantier D-3014",
+          "logo": "Réception",
+          "lignes": [
+            {
+              "b": "Solde",
+              "small": "Après réception",
+              "em": "9 600 €"
+            },
+            {
+              "b": "Retenue de garantie",
+              "small": "Si prévue au devis",
+              "em": "5 % max",
+              "fort": true
+            },
+            {
+              "b": "Base légale",
+              "small": "Marchés privés",
+              "em": "Loi 1971"
+            }
+          ]
+        },
+        "photo": "ph-b-echeancier-paiement-travaux-4.webp",
+        "cadrage": "50% 50%"
+      },
+      {
+        "titre": "Déposé avant, versé à l'étape validée.",
+        "em": "Déposé avant",
+        "dim": "",
+        "texte": "<p>Un échéancier peut aussi s'exécuter sans que l'argent passe par le compte de l'entreprise avant chaque étape. Avec Egicore, chaque échéance prévue au devis — acompte, situations, solde — est <strong>déposée par le client avant le démarrage</strong>. L'argent est gardé en sécurité chez un établissement de paiement, puis libéré à l'étape validée.</p><p>Concrètement : vous importez le devis, Egicore génère un lien de paiement <em>egicore.fr/p/…</em>, le client dépose la totalité du chantier ou étape par étape. À chaque étape atteinte, le client valide, le versement part sur votre compte. En cas de désaccord à la réception, l'argent ne bouge pas et un médiateur tranche, sans frais. Voir <a href=\"comment-ca-marche\">comment ça marche</a>.</p>",
+        "points": [
+          "Déposé avant le démarrage",
+          "Versé à l'étape validée",
+          "Désaccord : médiation à 0 €"
+        ],
+        "carte": {
+          "entete": "Avec Egicore",
+          "logo": "Chantier D-3014",
+          "lignes": [
+            {
+              "b": "Acompte",
+              "small": "Avant démarrage",
+              "em": "Déposé",
+              "fort": true
+            },
+            {
+              "b": "Chaque situation",
+              "small": "Étape validée",
+              "em": "Versée"
+            },
+            {
+              "b": "Lien de paiement",
+              "small": "Envoyé au client",
+              "em": "egicore.fr/p/…"
+            }
+          ]
+        },
+        "photo": "ph-b-echeancier-paiement-travaux-5.webp",
+        "cadrage": "50% 50%"
+      }
+    ],
+    "faq": [
+      {
+        "q": "Comment établir l'échéancier de paiement d'un chantier ?",
+        "r": "Trois temps : l'acompte à la commande (usage 20 à 30 % du devis, selon la réponse du gouvernement à la question écrite n° 7506), les situations au fil des étapes franchies, puis le solde à la réception. Tout est écrit dans le devis signé."
+      },
+      {
+        "q": "Combien d'acompte demander à la signature d'un devis ?",
+        "r": "Aucun minimum ni maximum légal : l'usage est de 20 à 30 % du total, davantage quand il faut commander du sur-mesure. Faire payer la totalité avant de commencer peut être jugé abusif."
+      },
+      {
+        "q": "Qu'est-ce qu'une situation de travaux ?",
+        "r": "Une situation est une facture intermédiaire déclenchée par une étape du chantier réellement franchie (fondations, hors d'eau, hors d'air…). Pour un CCMI, l'échéancier légal plafonne ce qui peut être perçu à chaque étape."
+      },
+      {
+        "q": "Qu'est-ce que la retenue de garantie de 5 % ?",
+        "r": "C'est une somme que le client peut conserver sur le solde pour pousser à la reprise si des réserves sont faites à la réception. La loi du 16 juillet 1971 la plafonne à 5 % et elle doit être écrite dans le devis."
+      },
+      {
+        "q": "L'échéancier CCMI s'applique-t-il à une rénovation ?",
+        "r": "Non. L'échéancier légal 15 / 25 / 40 / 60 / 75 / 95 % concerne le contrat de construction de maison individuelle avec fourniture de plan. Pour une rénovation, les étapes et pourcentages sont libres et choisis dans le devis."
+      }
+    ],
+    "sources": "Sources : <a href=\"https://questions.assemblee-nationale.fr/dyn/17/questions/QANR5L17QE7506\">question écrite n° 7506, Assemblée nationale, réponse publiée au JO le 9 décembre 2025</a> ; <a href=\"https://www.anil.org/signature-contrat-maison-individuelle/\">ANIL, échéancier de paiement du contrat de construction de maison individuelle</a> ; <a href=\"https://www.ffbatiment.fr/gestion-entreprise/passer-executer-un-marche/facturation-paiement/dossier/retenue-de-garantie-differences-marches-publics-prives\">FFB, retenue de garantie, loi du 16 juillet 1971</a>."
+  },
+  {
     "slug": "sequestre-ou-acompte-classique",
     "title": "Séquestre ou acompte classique : ce qui change",
     "excerpt": "Acompte encaissé ou déposé : les deux s'écrivent sur le devis, mais l'argent ne bouge pas au même moment. Voici la différence, côté pro et côté client.",

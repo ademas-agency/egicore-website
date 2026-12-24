@@ -1,5 +1,178 @@
 [
   {
+    "slug": "sequestre-ou-acompte-classique",
+    "title": "Séquestre ou acompte classique : ce qui change",
+    "excerpt": "Acompte encaissé ou déposé : les deux s'écrivent sur le devis, mais l'argent ne bouge pas au même moment. Voici la différence, côté pro et côté client.",
+    "category": "Guide",
+    "date": "24 décembre 2026",
+    "isoDate": "2026-12-24",
+    "modifie": "2026-12-24",
+    "readTime": 6,
+    "author": "Egicore",
+    "content": "",
+    "fil": "Séquestre",
+    "essentiel": "<strong>L'acompte classique passe sur le compte de l'entreprise dès la signature</strong> ; l'acompte sous séquestre est gardé en sécurité par un tiers, puis versé au moment prévu sur le devis. La différence se joue en cas d'annulation, de faillite ou de désaccord.",
+    "chapitres": [
+      {
+        "titre": "Un même mot. Deux manières de faire.",
+        "em": "Deux manières",
+        "dim": "",
+        "texte": "<p>Sur un devis de travaux, le mot « acompte » veut dire la même chose côté loi : un premier versement, par lequel le client et l'entreprise s'engagent chacun à aller au bout (<a href=\"https://www.service-public.gouv.fr/particuliers/vosdroits/F31187\">service-public.gouv.fr</a>). Le client doit payer le solde, l'entreprise doit faire le chantier.</p><p>Là où ça change, ce n'est ni le montant ni le vocabulaire : c'est l'endroit où l'argent passe, et à quel moment. Un acompte peut être <strong>encaissé</strong> par l'entreprise dès la signature, ou <strong>déposé</strong> chez un tiers qui le garde jusqu'au moment prévu sur le devis. Cette deuxième manière s'appelle le séquestre.</p><p>L'usage est fixé : entre 20 et 30 % du montant des travaux (<a href=\"https://questions.assemblee-nationale.fr/q17/17-7506QE.htm\">réponse du gouvernement à la question écrite n° 7506</a>).</p>",
+        "points": [
+          "Acompte : engagement des deux parties",
+          "Deux manières : encaissé, ou déposé",
+          "Usage : 20 à 30 % du devis"
+        ],
+        "carte": {
+          "entete": "Côté loi",
+          "logo": "Acompte",
+          "lignes": [
+            {
+              "b": "Pour le client",
+              "small": "Une fois signé",
+              "em": "Il paie le solde"
+            },
+            {
+              "b": "Pour l'entreprise",
+              "small": "Une fois signé",
+              "em": "Elle fait le chantier"
+            },
+            {
+              "b": "Usage",
+              "small": "Part du devis",
+              "em": "20 à 30 %",
+              "fort": true
+            }
+          ]
+        }
+      },
+      {
+        "titre": "Quand l'argent part.",
+        "em": "l'argent part",
+        "dim": "Avant, ou au bon moment.",
+        "texte": "<p>Avec un acompte classique, la somme passe sur le compte de l'entreprise dès la signature du devis. C'est simple, mais ça demande au client de confier son argent avant que le chantier commence. Pour une entreprise du <a href=\"metier-btp\">bâtiment</a>, l'argent est disponible pour commander les matériaux et démarrer.</p><p>Avec un acompte déposé, le client fait le virement, mais l'argent va chez un tiers de confiance, pas chez l'entreprise. Il y reste jusqu'au moment prévu : au démarrage pour l'acompte inscrit au devis, à la fin pour le solde. Sur un devis de 18 400 €, les 5 520 € d'acompte attendent chez le tiers. Chez Egicore, chaque ligne du devis déclenche un versement précis ; l'entreprise sait, avant de commander les matériaux, que l'argent est là.</p>",
+        "points": [
+          "Classique : encaissé à la signature",
+          "Déposé : gardé en sécurité chez un tiers",
+          "Versé au moment prévu sur le devis"
+        ],
+        "carte": {
+          "entete": "Devis D-2048 · 18 400 €",
+          "logo": "Acompte 30 %",
+          "lignes": [
+            {
+              "b": "Acompte classique",
+              "small": "À la signature",
+              "em": "Sur le compte du pro"
+            },
+            {
+              "b": "Acompte déposé",
+              "small": "À la signature",
+              "em": "Gardé en sécurité"
+            },
+            {
+              "b": "Versement au pro",
+              "small": "Au démarrage",
+              "em": "5 520 €",
+              "fort": true
+            }
+          ]
+        },
+        "photo": "ph-b-sequestre-ou-acompte-classique-2.webp",
+        "cadrage": "50% 50%"
+      },
+      {
+        "titre": "Si l'entreprise fait faillite.",
+        "em": "faillite",
+        "dim": "",
+        "texte": "<p>Quand une entreprise est placée en liquidation judiciaire, un client qui a versé un acompte classique devient ce que la loi appelle un <strong>créancier chirographaire</strong> : il est remboursé après tous les créanciers prioritaires, s'il reste des fonds (<a href=\"https://questions.assemblee-nationale.fr/q17/17-7506QE.htm\">réponse à la question écrite n° 7506</a>). Pour espérer récupérer sa mise, il doit déclarer sa créance au liquidateur dans un délai de 2 mois à partir de la publication du jugement au Bodacc (<a href=\"https://entreprendre.service-public.gouv.fr/vosdroits/F22330\">entreprendre.service-public.gouv.fr</a>).</p><p>Beaucoup de clients ne le savent pas, et finissent par renoncer. La somme versée est partie avec le reste.</p><p>Avec un acompte déposé, l'argent n'est jamais passé sur le compte de l'entreprise. Il est encore chez le tiers de confiance. Il revient au client si le chantier ne démarre pas.</p>",
+        "points": [
+          "Créancier chirographaire : remboursé en dernier",
+          "Déclaration de créance : 2 mois",
+          "Acompte déposé : pas sur le compte de l'entreprise"
+        ],
+        "carte": {
+          "entete": "Si l'entreprise fait faillite",
+          "logo": "Liquidation judiciaire",
+          "lignes": [
+            {
+              "b": "Acompte classique",
+              "small": "Statut du client",
+              "em": "Créancier chirographaire"
+            },
+            {
+              "b": "Délai pour déclarer",
+              "small": "Au Bodacc",
+              "em": "2 mois"
+            },
+            {
+              "b": "Acompte déposé",
+              "small": "Chez le tiers",
+              "em": "Revient au client",
+              "fort": true
+            }
+          ]
+        },
+        "photo": "ph-b-sequestre-ou-acompte-classique-3.webp",
+        "cadrage": "50% 50%"
+      },
+      {
+        "titre": "Si vous n'êtes pas d'accord.",
+        "em": "pas d'accord",
+        "dim": "L'argent attend.",
+        "texte": "<p>Un désaccord sur un chantier, ça arrive : une finition contestée, une date non tenue, un matériau remplacé. Quand l'acompte a été encaissé, la somme est déjà chez l'entreprise ; pour la récupérer ou obtenir un geste, le client doit négocier à partir de là.</p><p>Quand l'acompte est déposé, l'argent ne bouge pas tant que les deux parties ne sont pas d'accord. Chez Egicore, un médiateur peut être saisi, sans frais ni pour l'un ni pour l'autre, et l'argent attend sa décision chez le tiers.</p><p>Ce n'est pas la bonne solution pour tout : une vente immobilière passe par un notaire, les ventes entre particuliers restent entre particuliers. Pour un <a href=\"achat-metier-btp\">chantier entre un pro et un client</a>, c'est une autre manière de signer le même devis. <a href=\"comment-ca-marche\">Voir comment ça marche</a>, ou <a href=\"achat-recommander\">proposer la méthode à votre artisan</a>.</p>",
+        "points": [
+          "Classique : négocier à partir de l'argent déjà versé",
+          "Déposé : l'argent attend",
+          "Médiation à 0 €"
+        ],
+        "carte": {
+          "entete": "En cas de désaccord",
+          "logo": "Chantier D-2048",
+          "lignes": [
+            {
+              "b": "Acompte classique",
+              "small": "La somme est",
+              "em": "Chez l'entreprise"
+            },
+            {
+              "b": "Acompte déposé",
+              "small": "La somme est",
+              "em": "Chez le tiers"
+            },
+            {
+              "b": "Médiation",
+              "small": "Pour les deux parties",
+              "em": "0 €",
+              "fort": true
+            }
+          ]
+        },
+        "photo": "ph-b-sequestre-ou-acompte-classique-4.webp",
+        "cadrage": "50% 50%"
+      }
+    ],
+    "faq": [
+      {
+        "q": "Qu'est-ce qu'un acompte sous séquestre ?",
+        "r": "C'est un acompte que le client dépose non pas sur le compte de l'entreprise, mais chez un tiers de confiance qui le garde en sécurité. L'argent est ensuite versé à l'entreprise au moment prévu sur le devis (au démarrage pour l'acompte, à la fin pour le solde)."
+      },
+      {
+        "q": "Un acompte classique est-il perdu si l'entreprise fait faillite ?",
+        "r": "Pas forcément. Le client devient créancier chirographaire : il est remboursé après tous les créanciers prioritaires, s'il reste des fonds (réponse à la question écrite n° 7506). Il faut déclarer la créance au liquidateur dans un délai de 2 mois à partir de la publication au Bodacc."
+      },
+      {
+        "q": "Qui garde l'argent quand l'acompte est en séquestre ?",
+        "r": "Un tiers de confiance, indépendant du vendeur et du client. L'argent y reste jusqu'au moment prévu sur le devis ; en cas de désaccord, il n'est versé à personne tant que la situation n'est pas réglée."
+      },
+      {
+        "q": "L'acompte peut-il être annulé une fois versé ?",
+        "r": "L'acompte engage les deux parties : le client doit payer le solde, l'entreprise doit faire le chantier (service-public.gouv.fr). Il ne peut pas être annulé unilatéralement, contrairement aux arrhes. S'il est déposé en séquestre, un désaccord bloque le versement jusqu'à la médiation."
+      }
+    ],
+    "sources": "Sources : <a href=\"https://www.service-public.gouv.fr/particuliers/vosdroits/F31187\">service-public.gouv.fr, Acompte, avance, arrhes et avoir</a> ; <a href=\"https://questions.assemblee-nationale.fr/q17/17-7506QE.htm\">question écrite n° 7506, Assemblée nationale</a> ; <a href=\"https://entreprendre.service-public.gouv.fr/vosdroits/F22330\">entreprendre.service-public.gouv.fr, liquidation judiciaire d'une société</a>."
+  },
+  {
     "slug": "acompte-liquidation-judiciaire",
     "title": "L'entreprise est en liquidation judiciaire : l'acompte est-il perdu ?",
     "excerpt": "L'acompte peut être perdu en cas de liquidation. Pour conserver une chance, déclarez votre créance au liquidateur dans les 2 mois du BODACC.",
